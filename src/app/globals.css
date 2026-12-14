@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #202020;
+    font-family: var(--font-inter), "Inter", sans-serif;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #efe7de;
+    color: #202020;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Native details summary marker reset for editorial accordions */
+details > summary::-webkit-details-marker {
+  display: none;
+}

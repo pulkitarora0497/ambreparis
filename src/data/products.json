@@ -1,0 +1,3070 @@
+[
+  {
+    "id": "summer-oud",
+    "slug": "summer-oud-extrait-de-parfum",
+    "name": "Summer Oud",
+    "shortDescription": "Oud · Saffron · Lavender · 100 ml",
+    "description": "Crafted with fine French perfume oils, Summer Oud balances luminous saffron and bergamot over French lavender and warm agarwood for a lingering signature from day to night.",
+    "price": 1990,
+    "mrp": 2990,
+    "images": [
+      "/products/perfume-summer-oud.png",
+      "/products/perfume-summer-oud-lifestyle.jpg",
+      "/products/perfume-glass-detail.jpg",
+      "/products/perfume-formulation-notes.jpg",
+      "/products/perfume-summer-oud-nobg.png"
+    ],
+    "category": "perfumes",
+    "categoryLabel": "Perfumes",
+    "tags": [
+      "Extrait de Parfum",
+      "100 ml",
+      "French Perfume Oils",
+      "Unisex"
+    ],
+    "featured": true,
+    "bestseller": true,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "summer-oud-100ml",
+        "label": "100 ml",
+        "subLabel": "Extrait de Parfum",
+        "price": 1990,
+        "mrp": 2990,
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "capacity": "100 ml / 3.4 fl oz",
+      "materials": "Fine French perfume oils housed in heavy architectural glass",
+      "notes": "Top: Saffron & Bergamot. Heart: French Lavender & Rose. Base: Warm Agarwood & White Musk.",
+      "care": "Store in a cool, dry place away from direct sunlight."
+    },
+    "seoTitle": "Summer Oud Extrait de Parfum (100 ml) | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Summer Oud Extrait de Parfum crafted with fine French perfume oils. Oud · Saffron · Lavender · 100 ml. Includes 1-year complimentary warranty.",
+    "altText": "AMBRÉ Summer Oud Extrait de Parfum 100ml glass flacon"
+  },
+  {
+    "id": "sweetheart",
+    "slug": "sweetheart-extrait-de-parfum",
+    "name": "Sweetheart",
+    "shortDescription": "Damask Rose · Peony · Vanilla · 100 ml",
+    "description": "Soft floral radiance composed with fine French perfume oils. Damask rose and airy peony settle gently into warm Madagascar vanilla for effortless daytime elegance.",
+    "price": 1990,
+    "mrp": 2990,
+    "images": [
+      "/products/perfume-sweetheart.jpg",
+      "/products/perfume-sweetheart-nobg.png",
+      "/products/perfume-glass-detail.jpg",
+      "/products/perfume-formulation-notes.jpg"
+    ],
+    "category": "perfumes",
+    "categoryLabel": "Perfumes",
+    "tags": [
+      "Extrait de Parfum",
+      "100 ml",
+      "French Perfume Oils",
+      "Unisex"
+    ],
+    "featured": true,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "sweetheart-100ml",
+        "label": "100 ml",
+        "subLabel": "Extrait de Parfum",
+        "price": 1990,
+        "mrp": 2990,
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "capacity": "100 ml / 3.4 fl oz",
+      "materials": "Fine French perfume oils housed in heavy architectural glass",
+      "notes": "Top: Pink Pepper & Pear. Heart: Damask Rose & Peony. Base: Madagascar Vanilla & Cashmere Wood.",
+      "care": "Store in a cool, dry place away from direct sunlight."
+    },
+    "seoTitle": "Sweetheart Extrait de Parfum (100 ml) | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Sweetheart Extrait de Parfum crafted with fine French perfume oils. Damask Rose · Peony · Vanilla · 100 ml. Includes 1-year complimentary warranty.",
+    "altText": "AMBRÉ Sweetheart Extrait de Parfum 100ml blush glass bottle"
+  },
+  {
+    "id": "ice",
+    "slug": "ice-extrait-de-parfum",
+    "name": "Ice",
+    "shortDescription": "Bergamot · Sea Salt · White Cedar · 100 ml",
+    "description": "Crisp citrus and mineral sea salt uplift a clean heart of crushed mint and neroli over dry white cedarwood, designed for warm weather and daytime clarity.",
+    "price": 1990,
+    "mrp": 2990,
+    "images": [
+      "/products/perfume-ice.png",
+      "/products/perfume-ice-studio.jpg",
+      "/products/perfume-ice-nobg.png",
+      "/products/perfume-glass-detail.jpg"
+    ],
+    "category": "perfumes",
+    "categoryLabel": "Perfumes",
+    "tags": [
+      "Extrait de Parfum",
+      "100 ml",
+      "French Perfume Oils",
+      "Unisex"
+    ],
+    "featured": true,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "ice-100ml",
+        "label": "100 ml",
+        "subLabel": "Extrait de Parfum",
+        "price": 1990,
+        "mrp": 2990,
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "capacity": "100 ml / 3.4 fl oz",
+      "materials": "Fine French perfume oils housed in heavy architectural glass",
+      "notes": "Top: Calabrian Bergamot & Mint. Heart: Sea Salt & Neroli. Base: White Cedar & Ambroxan.",
+      "care": "Store in a cool, dry place away from direct sunlight."
+    },
+    "seoTitle": "Ice Extrait de Parfum (100 ml) | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Ice Extrait de Parfum crafted with fine French perfume oils. Bergamot · Sea Salt · White Cedar · 100 ml. Includes 1-year complimentary warranty.",
+    "altText": "AMBRÉ Ice Extrait de Parfum 100ml aquatic blue bottle"
+  },
+  {
+    "id": "millionaire",
+    "slug": "millionaire-extrait-de-parfum",
+    "name": "Millionaire",
+    "shortDescription": "Ambergris · Warm Spice · Sandalwood · 100 ml",
+    "description": "Golden ambergris and warm cardamom unfold into toasted tonka bean and smooth Mysore sandalwood, crafted for evening presence and celebratory occasions.",
+    "price": 1990,
+    "mrp": 2990,
+    "images": [
+      "/products/perfume-millionaire.png",
+      "/products/perfume-millionaire-studio.jpg",
+      "/products/perfume-millionaire-nobg.png",
+      "/products/perfume-glass-detail.jpg"
+    ],
+    "category": "perfumes",
+    "categoryLabel": "Perfumes",
+    "tags": [
+      "Extrait de Parfum",
+      "100 ml",
+      "French Perfume Oils",
+      "Unisex"
+    ],
+    "featured": true,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "millionaire-100ml",
+        "label": "100 ml",
+        "subLabel": "Extrait de Parfum",
+        "price": 1990,
+        "mrp": 2990,
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "capacity": "100 ml / 3.4 fl oz",
+      "materials": "Fine French perfume oils housed in heavy architectural glass",
+      "notes": "Top: Blood Mandarin & Cardamom. Heart: Warm Cinnamon & Ambergris. Base: Sandalwood & Tonka Bean.",
+      "care": "Store in a cool, dry place away from direct sunlight."
+    },
+    "seoTitle": "Millionaire Extrait de Parfum (100 ml) | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Millionaire Extrait de Parfum crafted with fine French perfume oils. Ambergris · Warm Spice · Sandalwood · 100 ml. Includes 1-year complimentary warranty.",
+    "altText": "AMBRÉ Millionaire Extrait de Parfum 100ml golden bottle"
+  },
+  {
+    "id": "pure-linen-shirt-ivory",
+    "slug": "pure-linen-shirt-ivory",
+    "name": "Pure Linen Shirt — Ivory",
+    "shortDescription": "Ivory · Sizes: S, M, L, XL, XXL",
+    "description": "Breathable unisex Pure Linen Shirt (60 LEA) in Ivory, crafted from organically sourced long-staple flax for effortless everyday comfort and crisp drape.",
+    "price": 1490,
+    "mrp": 1990,
+    "images": [
+      "/products/shirt-ivory.png",
+      "/products/shirt-ivory-model.jpg",
+      "/products/shirt-linen-weave.jpg",
+      "/images/hero-shirts-group.jpg"
+    ],
+    "category": "shirts",
+    "categoryLabel": "Pure Linen Shirt (60 LEA)",
+    "tags": [
+      "60 LEA Linen",
+      "Unisex",
+      "Ivory",
+      "Everyday Luxury"
+    ],
+    "featured": true,
+    "bestseller": true,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pure-linen-shirt-ivory-s",
+        "label": "Ivory",
+        "subLabel": "Size S",
+        "colorHex": "#FFFFFF",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-ivory-m",
+        "label": "Ivory",
+        "subLabel": "Size M",
+        "colorHex": "#FFFFFF",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-ivory-l",
+        "label": "Ivory",
+        "subLabel": "Size L",
+        "colorHex": "#FFFFFF",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-ivory-xl",
+        "label": "Ivory",
+        "subLabel": "Size XL",
+        "colorHex": "#FFFFFF",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-ivory-xxl",
+        "label": "Ivory",
+        "subLabel": "Size XXL",
+        "colorHex": "#FFFFFF",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "materials": "100% pure 60 LEA linen crafted from organically sourced flax",
+      "care": "Machine wash cold on a gentle cycle with mild detergent. Line dry in shade.",
+      "dimensions": "Relaxed unisex everyday silhouette across S, M, L, XL, and XXL"
+    },
+    "seoTitle": "Pure Linen Shirt — Ivory (60 LEA Pure Linen) | AMBRÉ",
+    "seoDescription": "Buy AMBRÉ Pure Linen Shirt — Ivory crafted from breathable 60 LEA pure linen. Available in S–XXL with 1-year warranty and free shipping.",
+    "altText": "AMBRÉ Pure Linen Shirt — Ivory crafted from 60 LEA pure linen"
+  },
+  {
+    "id": "pure-linen-shirt-warm-sand",
+    "slug": "pure-linen-shirt-warm-sand",
+    "name": "Pure Linen Shirt — Warm Sand",
+    "shortDescription": "Warm Sand · Sizes: S, M, L, XL, XXL",
+    "description": "Breathable unisex Pure Linen Shirt (60 LEA) in Warm Sand, crafted from organically sourced long-staple flax for effortless everyday comfort and crisp drape.",
+    "price": 1490,
+    "mrp": 1990,
+    "images": [
+      "/products/shirt-warm-sand.jpg",
+      "/products/shirt-linen-weave.jpg",
+      "/images/hero-shirts-group.jpg"
+    ],
+    "category": "shirts",
+    "categoryLabel": "Pure Linen Shirt (60 LEA)",
+    "tags": [
+      "60 LEA Linen",
+      "Unisex",
+      "Warm Sand",
+      "Everyday Luxury"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pure-linen-shirt-warm-sand-s",
+        "label": "Warm Sand",
+        "subLabel": "Size S",
+        "colorHex": "#C6A98A",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-warm-sand-m",
+        "label": "Warm Sand",
+        "subLabel": "Size M",
+        "colorHex": "#C6A98A",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-warm-sand-l",
+        "label": "Warm Sand",
+        "subLabel": "Size L",
+        "colorHex": "#C6A98A",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-warm-sand-xl",
+        "label": "Warm Sand",
+        "subLabel": "Size XL",
+        "colorHex": "#C6A98A",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-warm-sand-xxl",
+        "label": "Warm Sand",
+        "subLabel": "Size XXL",
+        "colorHex": "#C6A98A",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "materials": "100% pure 60 LEA linen crafted from organically sourced flax",
+      "care": "Machine wash cold on a gentle cycle with mild detergent. Line dry in shade.",
+      "dimensions": "Relaxed unisex everyday silhouette across S, M, L, XL, and XXL"
+    },
+    "seoTitle": "Pure Linen Shirt — Warm Sand (60 LEA Pure Linen) | AMBRÉ",
+    "seoDescription": "Buy AMBRÉ Pure Linen Shirt — Warm Sand crafted from breathable 60 LEA pure linen. Available in S–XXL with 1-year warranty and free shipping.",
+    "altText": "AMBRÉ Pure Linen Shirt — Warm Sand crafted from 60 LEA pure linen"
+  },
+  {
+    "id": "pure-linen-shirt-charcoal",
+    "slug": "pure-linen-shirt-charcoal",
+    "name": "Pure Linen Shirt — Charcoal",
+    "shortDescription": "Charcoal · Sizes: S, M, L, XL, XXL",
+    "description": "Breathable unisex Pure Linen Shirt (60 LEA) in Charcoal, crafted from organically sourced long-staple flax for effortless everyday comfort and crisp drape.",
+    "price": 1490,
+    "mrp": 1990,
+    "images": [
+      "/products/shirt-charcoal.jpg",
+      "/products/shirt-linen-weave.jpg",
+      "/images/hero-shirts-group.jpg"
+    ],
+    "category": "shirts",
+    "categoryLabel": "Pure Linen Shirt (60 LEA)",
+    "tags": [
+      "60 LEA Linen",
+      "Unisex",
+      "Charcoal",
+      "Everyday Luxury"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pure-linen-shirt-charcoal-s",
+        "label": "Charcoal",
+        "subLabel": "Size S",
+        "colorHex": "#202020",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-charcoal-m",
+        "label": "Charcoal",
+        "subLabel": "Size M",
+        "colorHex": "#202020",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-charcoal-l",
+        "label": "Charcoal",
+        "subLabel": "Size L",
+        "colorHex": "#202020",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-charcoal-xl",
+        "label": "Charcoal",
+        "subLabel": "Size XL",
+        "colorHex": "#202020",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-charcoal-xxl",
+        "label": "Charcoal",
+        "subLabel": "Size XXL",
+        "colorHex": "#202020",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "materials": "100% pure 60 LEA linen crafted from organically sourced flax",
+      "care": "Machine wash cold on a gentle cycle with mild detergent. Line dry in shade.",
+      "dimensions": "Relaxed unisex everyday silhouette across S, M, L, XL, and XXL"
+    },
+    "seoTitle": "Pure Linen Shirt — Charcoal (60 LEA Pure Linen) | AMBRÉ",
+    "seoDescription": "Buy AMBRÉ Pure Linen Shirt — Charcoal crafted from breathable 60 LEA pure linen. Available in S–XXL with 1-year warranty and free shipping.",
+    "altText": "AMBRÉ Pure Linen Shirt — Charcoal crafted from 60 LEA pure linen"
+  },
+  {
+    "id": "pure-linen-shirt-sage-olive",
+    "slug": "pure-linen-shirt-sage-olive",
+    "name": "Pure Linen Shirt — Sage Olive",
+    "shortDescription": "Sage Olive · Sizes: S, M, L, XL, XXL",
+    "description": "Breathable unisex Pure Linen Shirt (60 LEA) in Sage Olive, crafted from organically sourced long-staple flax for effortless everyday comfort and crisp drape.",
+    "price": 1490,
+    "mrp": 1990,
+    "images": [
+      "/products/shirt-sage-olive.jpg",
+      "/products/shirt-royal-green.jpg",
+      "/products/shirt-linen-weave.jpg"
+    ],
+    "category": "shirts",
+    "categoryLabel": "Pure Linen Shirt (60 LEA)",
+    "tags": [
+      "60 LEA Linen",
+      "Unisex",
+      "Sage Olive",
+      "Everyday Luxury"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pure-linen-shirt-sage-olive-s",
+        "label": "Sage Olive",
+        "subLabel": "Size S",
+        "colorHex": "#2D5A3C",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-sage-olive-m",
+        "label": "Sage Olive",
+        "subLabel": "Size M",
+        "colorHex": "#2D5A3C",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-sage-olive-l",
+        "label": "Sage Olive",
+        "subLabel": "Size L",
+        "colorHex": "#2D5A3C",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-sage-olive-xl",
+        "label": "Sage Olive",
+        "subLabel": "Size XL",
+        "colorHex": "#2D5A3C",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      },
+      {
+        "id": "pure-linen-shirt-sage-olive-xxl",
+        "label": "Sage Olive",
+        "subLabel": "Size XXL",
+        "colorHex": "#2D5A3C",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "materials": "100% pure 60 LEA linen crafted from organically sourced flax",
+      "care": "Machine wash cold on a gentle cycle with mild detergent. Line dry in shade.",
+      "dimensions": "Relaxed unisex everyday silhouette across S, M, L, XL, and XXL"
+    },
+    "seoTitle": "Pure Linen Shirt — Sage Olive (60 LEA Pure Linen) | AMBRÉ",
+    "seoDescription": "Buy AMBRÉ Pure Linen Shirt — Sage Olive crafted from breathable 60 LEA pure linen. Available in S–XXL with 1-year warranty and free shipping.",
+    "altText": "AMBRÉ Pure Linen Shirt — Sage Olive crafted from 60 LEA pure linen"
+  },
+  {
+    "id": "full-grain-wallet-espresso",
+    "slug": "full-grain-wallet-espresso",
+    "name": "Full-Grain Wallet — Espresso",
+    "shortDescription": "Full-Grain Leather · Espresso Brown",
+    "description": "Slim-profile full-grain leather bifold in Espresso Brown, engineered to carry up to 10 cards and flat currency notes without pocket bulk.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/wallet-espresso.jpg",
+      "/products/wallet-open-capacity.jpg",
+      "/products/wallet-cognac.jpg",
+      "/images/hero-leather.jpg"
+    ],
+    "category": "wallets",
+    "categoryLabel": "Leather Wallets",
+    "tags": [
+      "Full-Grain Leather",
+      "Slim Bifold",
+      "Espresso Brown"
+    ],
+    "featured": true,
+    "bestseller": true,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "full-grain-wallet-espresso-std",
+        "label": "Espresso Brown",
+        "colorHex": "#58432A",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "materials": "Supple full-grain leather with reinforced stitching and burnished edges",
+      "capacity": "Up to 10 cards and flat currency compartment",
+      "care": "Wipe gently with a dry soft cloth."
+    },
+    "seoTitle": "Full-Grain Wallet — Espresso | Slim Full-Grain Leather Bifold | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Full-Grain Wallet — Espresso crafted from supple full-grain leather with a slim pocket profile and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Full-Grain Wallet — Espresso slim full-grain leather bifold"
+  },
+  {
+    "id": "full-grain-wallet-cognac-tan",
+    "slug": "full-grain-wallet-cognac-tan",
+    "name": "Full-Grain Wallet — Cognac Tan",
+    "shortDescription": "Full-Grain Leather · Cognac Tan",
+    "description": "Slim-profile full-grain leather bifold in Cognac Tan, engineered to carry up to 10 cards and flat currency notes without pocket bulk.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/wallet-cognac-tan.jpg",
+      "/products/wallet-cognac.jpg",
+      "/products/wallet-open-capacity.jpg"
+    ],
+    "category": "wallets",
+    "categoryLabel": "Leather Wallets",
+    "tags": [
+      "Full-Grain Leather",
+      "Slim Bifold",
+      "Cognac Tan"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "full-grain-wallet-cognac-tan-std",
+        "label": "Cognac Tan",
+        "colorHex": "#C6A98A",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "materials": "Supple full-grain leather with reinforced stitching and burnished edges",
+      "capacity": "Up to 10 cards and flat currency compartment",
+      "care": "Wipe gently with a dry soft cloth."
+    },
+    "seoTitle": "Full-Grain Wallet — Cognac Tan | Slim Full-Grain Leather Bifold | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Full-Grain Wallet — Cognac Tan crafted from supple full-grain leather with a slim pocket profile and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Full-Grain Wallet — Cognac Tan slim full-grain leather bifold"
+  },
+  {
+    "id": "full-grain-wallet-obsidian",
+    "slug": "full-grain-wallet-obsidian",
+    "name": "Full-Grain Wallet — Obsidian",
+    "shortDescription": "Full-Grain Leather · Obsidian Black",
+    "description": "Slim-profile full-grain leather bifold in Obsidian Black, engineered to carry up to 10 cards and flat currency notes without pocket bulk.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/wallet-obsidian.jpg",
+      "/products/wallet-open-capacity.jpg",
+      "/images/hero-leather.jpg"
+    ],
+    "category": "wallets",
+    "categoryLabel": "Leather Wallets",
+    "tags": [
+      "Full-Grain Leather",
+      "Slim Bifold",
+      "Obsidian Black"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "full-grain-wallet-obsidian-std",
+        "label": "Obsidian Black",
+        "colorHex": "#202020",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "materials": "Supple full-grain leather with reinforced stitching and burnished edges",
+      "capacity": "Up to 10 cards and flat currency compartment",
+      "care": "Wipe gently with a dry soft cloth."
+    },
+    "seoTitle": "Full-Grain Wallet — Obsidian | Slim Full-Grain Leather Bifold | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Full-Grain Wallet — Obsidian crafted from supple full-grain leather with a slim pocket profile and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Full-Grain Wallet — Obsidian slim full-grain leather bifold"
+  },
+  {
+    "id": "full-grain-wallet-warm-taupe",
+    "slug": "full-grain-wallet-warm-taupe",
+    "name": "Full-Grain Wallet — Warm Taupe",
+    "shortDescription": "Full-Grain Leather · Warm Taupe",
+    "description": "Slim-profile full-grain leather bifold in Warm Taupe, engineered to carry up to 10 cards and flat currency notes without pocket bulk.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/wallet-warm-taupe.jpg",
+      "/products/wallet-open-capacity.jpg",
+      "/images/hero-leather.jpg"
+    ],
+    "category": "wallets",
+    "categoryLabel": "Leather Wallets",
+    "tags": [
+      "Full-Grain Leather",
+      "Slim Bifold",
+      "Warm Taupe"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "full-grain-wallet-warm-taupe-std",
+        "label": "Warm Taupe",
+        "colorHex": "#8D857B",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "materials": "Supple full-grain leather with reinforced stitching and burnished edges",
+      "capacity": "Up to 10 cards and flat currency compartment",
+      "care": "Wipe gently with a dry soft cloth."
+    },
+    "seoTitle": "Full-Grain Wallet — Warm Taupe | Slim Full-Grain Leather Bifold | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Full-Grain Wallet — Warm Taupe crafted from supple full-grain leather with a slim pocket profile and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Full-Grain Wallet — Warm Taupe slim full-grain leather bifold"
+  },
+  {
+    "id": "laptop-tote-indigo-diamond",
+    "slug": "laptop-tote-indigo-diamond",
+    "name": "Indigo Diamond Laptop Tote",
+    "shortDescription": "Blue & Teal Geometric · Vegan Leather Base",
+    "description": "Built to carry your 14-inch MacBook Air, charger, notebook, and daily essentials with 2 main zipper compartments, 2 slip pockets, rear quick-access zip, and a reinforced vegan leather base with 4 metal rivets.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/laptop-tote-indigo-diamond.jpg",
+      "/products/laptop-tote-inside-detail.jpg",
+      "/products/laptop-tote-base-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "laptop-tote",
+    "bagStyleLabel": "Laptop Tote (MacBook Air)",
+    "tags": [
+      "Laptop Tote",
+      "MacBook Air",
+      "Woven Jacquard",
+      "Vegan Leather Base"
+    ],
+    "featured": true,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "laptop-tote-indigo-diamond-ed",
+        "label": "Indigo Diamond Laptop Tote",
+        "subLabel": "Blue & Teal Geometric · Vegan Leather Base",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "capacity": "Fits 14-inch MacBook Air, notebook, and daily essentials",
+      "compartments": "2 main zipper compartments, 2 slip pockets, 1 inside zip pocket, 1 rear zip pocket",
+      "materials": "Artisan woven jacquard with diagonal vegan leatherette base and 4 brass rivets"
+    },
+    "seoTitle": "Indigo Diamond Laptop Tote — MacBook Air Laptop Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Indigo Diamond Laptop Tote tailored for 14-inch MacBook Air with dual zip compartments and reinforced vegan leather base.",
+    "altText": "AMBRÉ Indigo Diamond Laptop Tote for MacBook Air"
+  },
+  {
+    "id": "laptop-tote-royal-damask",
+    "slug": "laptop-tote-royal-damask",
+    "name": "Royal Damask Laptop Tote",
+    "shortDescription": "Coral, Teal & Gold · Vegan Leather Base",
+    "description": "Built to carry your 14-inch MacBook Air, charger, notebook, and daily essentials with 2 main zipper compartments, 2 slip pockets, rear quick-access zip, and a reinforced vegan leather base with 4 metal rivets.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/laptop-tote-royal-damask.jpg",
+      "/products/laptop-tote-inside-detail.jpg",
+      "/products/laptop-tote-base-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "laptop-tote",
+    "bagStyleLabel": "Laptop Tote (MacBook Air)",
+    "tags": [
+      "Laptop Tote",
+      "MacBook Air",
+      "Woven Jacquard",
+      "Vegan Leather Base"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "laptop-tote-royal-damask-ed",
+        "label": "Royal Damask Laptop Tote",
+        "subLabel": "Coral, Teal & Gold · Vegan Leather Base",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "capacity": "Fits 14-inch MacBook Air, notebook, and daily essentials",
+      "compartments": "2 main zipper compartments, 2 slip pockets, 1 inside zip pocket, 1 rear zip pocket",
+      "materials": "Artisan woven jacquard with diagonal vegan leatherette base and 4 brass rivets"
+    },
+    "seoTitle": "Royal Damask Laptop Tote — MacBook Air Laptop Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Royal Damask Laptop Tote tailored for 14-inch MacBook Air with dual zip compartments and reinforced vegan leather base.",
+    "altText": "AMBRÉ Royal Damask Laptop Tote for MacBook Air"
+  },
+  {
+    "id": "laptop-tote-turquoise-botanical",
+    "slug": "laptop-tote-turquoise-botanical",
+    "name": "Turquoise Botanical Tote",
+    "shortDescription": "Aqua & Coral Floral · Vegan Leather Base",
+    "description": "Built to carry your 14-inch MacBook Air, charger, notebook, and daily essentials with 2 main zipper compartments, 2 slip pockets, rear quick-access zip, and a reinforced vegan leather base with 4 metal rivets.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/laptop-tote-turquoise-botanical.jpg",
+      "/products/laptop-tote-inside-detail.jpg",
+      "/products/laptop-tote-base-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "laptop-tote",
+    "bagStyleLabel": "Laptop Tote (MacBook Air)",
+    "tags": [
+      "Laptop Tote",
+      "MacBook Air",
+      "Woven Jacquard",
+      "Vegan Leather Base"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "laptop-tote-turquoise-botanical-ed",
+        "label": "Turquoise Botanical Tote",
+        "subLabel": "Aqua & Coral Floral · Vegan Leather Base",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "capacity": "Fits 14-inch MacBook Air, notebook, and daily essentials",
+      "compartments": "2 main zipper compartments, 2 slip pockets, 1 inside zip pocket, 1 rear zip pocket",
+      "materials": "Artisan woven jacquard with diagonal vegan leatherette base and 4 brass rivets"
+    },
+    "seoTitle": "Turquoise Botanical Tote — MacBook Air Laptop Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Turquoise Botanical Tote tailored for 14-inch MacBook Air with dual zip compartments and reinforced vegan leather base.",
+    "altText": "AMBRÉ Turquoise Botanical Tote for MacBook Air"
+  },
+  {
+    "id": "laptop-tote-cobalt-block-print",
+    "slug": "laptop-tote-cobalt-block-print",
+    "name": "Cobalt Block-Print Tote",
+    "shortDescription": "Indigo & Ivory · Vegan Leather Base",
+    "description": "Built to carry your 14-inch MacBook Air, charger, notebook, and daily essentials with 2 main zipper compartments, 2 slip pockets, rear quick-access zip, and a reinforced vegan leather base with 4 metal rivets.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/laptop-tote-cobalt-block-print.jpg",
+      "/products/laptop-tote-inside-detail.jpg",
+      "/products/laptop-tote-base-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "laptop-tote",
+    "bagStyleLabel": "Laptop Tote (MacBook Air)",
+    "tags": [
+      "Laptop Tote",
+      "MacBook Air",
+      "Woven Jacquard",
+      "Vegan Leather Base"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "laptop-tote-cobalt-block-print-ed",
+        "label": "Cobalt Block-Print Tote",
+        "subLabel": "Indigo & Ivory · Vegan Leather Base",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "capacity": "Fits 14-inch MacBook Air, notebook, and daily essentials",
+      "compartments": "2 main zipper compartments, 2 slip pockets, 1 inside zip pocket, 1 rear zip pocket",
+      "materials": "Artisan woven jacquard with diagonal vegan leatherette base and 4 brass rivets"
+    },
+    "seoTitle": "Cobalt Block-Print Tote — MacBook Air Laptop Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Cobalt Block-Print Tote tailored for 14-inch MacBook Air with dual zip compartments and reinforced vegan leather base.",
+    "altText": "AMBRÉ Cobalt Block-Print Tote for MacBook Air"
+  },
+  {
+    "id": "laptop-tote-blossom-meadow",
+    "slug": "laptop-tote-blossom-meadow",
+    "name": "Blossom Meadow Tote",
+    "shortDescription": "Ivory, Coral & Pink · Vegan Leather Base",
+    "description": "Built to carry your 14-inch MacBook Air, charger, notebook, and daily essentials with 2 main zipper compartments, 2 slip pockets, rear quick-access zip, and a reinforced vegan leather base with 4 metal rivets.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/laptop-tote-blossom-meadow.jpg",
+      "/products/laptop-tote-inside-detail.jpg",
+      "/products/laptop-tote-base-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "laptop-tote",
+    "bagStyleLabel": "Laptop Tote (MacBook Air)",
+    "tags": [
+      "Laptop Tote",
+      "MacBook Air",
+      "Woven Jacquard",
+      "Vegan Leather Base"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "laptop-tote-blossom-meadow-ed",
+        "label": "Blossom Meadow Tote",
+        "subLabel": "Ivory, Coral & Pink · Vegan Leather Base",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "capacity": "Fits 14-inch MacBook Air, notebook, and daily essentials",
+      "compartments": "2 main zipper compartments, 2 slip pockets, 1 inside zip pocket, 1 rear zip pocket",
+      "materials": "Artisan woven jacquard with diagonal vegan leatherette base and 4 brass rivets"
+    },
+    "seoTitle": "Blossom Meadow Tote — MacBook Air Laptop Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Blossom Meadow Tote tailored for 14-inch MacBook Air with dual zip compartments and reinforced vegan leather base.",
+    "altText": "AMBRÉ Blossom Meadow Tote for MacBook Air"
+  },
+  {
+    "id": "aztec-heritage-tote",
+    "slug": "aztec-heritage-tote",
+    "name": "Aztec Heritage Tote",
+    "shortDescription": "Woven Jacquard · Navy & Crimson",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/tote-aztec-heritage.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/tote-back-detail.jpg",
+      "/products/tote-side-detail.jpg",
+      "/products/tote-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": true,
+    "bestseller": true,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "aztec-heritage-tote-ed",
+        "label": "Aztec Heritage Tote",
+        "subLabel": "Woven Jacquard · Navy & Crimson",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Aztec Heritage Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Aztec Heritage Tote (Woven Jacquard · Navy & Crimson). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Aztec Heritage Tote woven jacquard tote bag"
+  },
+  {
+    "id": "diamond-ikat-tote",
+    "slug": "diamond-ikat-tote",
+    "name": "Diamond Ikat Tote",
+    "shortDescription": "Obsidian & Multi",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/tote-diamond-ikat.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/tote-back-detail.jpg",
+      "/products/tote-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "diamond-ikat-tote-ed",
+        "label": "Diamond Ikat Tote",
+        "subLabel": "Obsidian & Multi",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Diamond Ikat Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Diamond Ikat Tote (Obsidian & Multi). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Diamond Ikat Tote woven jacquard tote bag"
+  },
+  {
+    "id": "atelier-stripe-tote",
+    "slug": "atelier-stripe-tote",
+    "name": "Atelier Stripe Tote",
+    "shortDescription": "Crimson, Olive & Ochre",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/tote-atelier-stripe.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/tote-back-detail.jpg",
+      "/products/tote-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "atelier-stripe-tote-ed",
+        "label": "Atelier Stripe Tote",
+        "subLabel": "Crimson, Olive & Ochre",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Atelier Stripe Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Atelier Stripe Tote (Crimson, Olive & Ochre). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Atelier Stripe Tote woven jacquard tote bag"
+  },
+  {
+    "id": "riviera-chevron-tote",
+    "slug": "riviera-chevron-tote",
+    "name": "Riviera Chevron Tote",
+    "shortDescription": "Teal & Rose",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/tote-riviera-chevron.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/tote-back-detail.jpg",
+      "/products/tote-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "riviera-chevron-tote-ed",
+        "label": "Riviera Chevron Tote",
+        "subLabel": "Teal & Rose",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Riviera Chevron Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Riviera Chevron Tote (Teal & Rose). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Riviera Chevron Tote woven jacquard tote bag"
+  },
+  {
+    "id": "noir-medallion-tote",
+    "slug": "noir-medallion-tote",
+    "name": "Noir Medallion Tote",
+    "shortDescription": "Charcoal & Ivory",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/tote-noir-medallion.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/tote-back-detail.jpg",
+      "/products/tote-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "noir-medallion-tote-ed",
+        "label": "Noir Medallion Tote",
+        "subLabel": "Charcoal & Ivory",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Noir Medallion Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Noir Medallion Tote (Charcoal & Ivory). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Noir Medallion Tote woven jacquard tote bag"
+  },
+  {
+    "id": "midnight-chevron-ikat-long-tote",
+    "slug": "midnight-chevron-ikat-long-tote",
+    "name": "Midnight Chevron Ikat Long Tote",
+    "shortDescription": "Noir & Ivory",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/long-tote-midnight-chevron-ikat.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/long-tote-back-detail.jpg",
+      "/products/long-tote-dimensions-detail.png"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "midnight-chevron-ikat-long-tote-ed",
+        "label": "Midnight Chevron Ikat Long Tote",
+        "subLabel": "Noir & Ivory",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Midnight Chevron Ikat Long Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Midnight Chevron Ikat Long Tote (Noir & Ivory). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Midnight Chevron Ikat Long Tote woven jacquard tote bag"
+  },
+  {
+    "id": "obsidian-ikat-long-tote",
+    "slug": "obsidian-ikat-long-tote",
+    "name": "Obsidian Ikat Long Tote",
+    "shortDescription": "Black & Warm Cream",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/long-tote-obsidian-ikat.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/long-tote-back-detail.jpg",
+      "/products/long-tote-dimensions-detail.png"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "obsidian-ikat-long-tote-ed",
+        "label": "Obsidian Ikat Long Tote",
+        "subLabel": "Black & Warm Cream",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Obsidian Ikat Long Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Obsidian Ikat Long Tote (Black & Warm Cream). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Obsidian Ikat Long Tote woven jacquard tote bag"
+  },
+  {
+    "id": "charcoal-patola-ikat-long-tote",
+    "slug": "charcoal-patola-ikat-long-tote",
+    "name": "Charcoal Patola Ikat Long Tote",
+    "shortDescription": "Black & Warm Grey",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/long-tote-charcoal-patola-ikat.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/long-tote-back-detail.jpg",
+      "/products/long-tote-dimensions-detail.png"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "charcoal-patola-ikat-long-tote-ed",
+        "label": "Charcoal Patola Ikat Long Tote",
+        "subLabel": "Black & Warm Grey",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Charcoal Patola Ikat Long Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Charcoal Patola Ikat Long Tote (Black & Warm Grey). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Charcoal Patola Ikat Long Tote woven jacquard tote bag"
+  },
+  {
+    "id": "royal-medallion-long-tote",
+    "slug": "royal-medallion-long-tote",
+    "name": "Royal Medallion Long Tote",
+    "shortDescription": "Navy & Crimson",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/long-tote-royal-medallion.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/long-tote-back-detail.jpg",
+      "/products/long-tote-dimensions-detail.png"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "royal-medallion-long-tote-ed",
+        "label": "Royal Medallion Long Tote",
+        "subLabel": "Navy & Crimson",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Royal Medallion Long Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Royal Medallion Long Tote (Navy & Crimson). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Royal Medallion Long Tote woven jacquard tote bag"
+  },
+  {
+    "id": "sandstone-tribal-long-tote",
+    "slug": "sandstone-tribal-long-tote",
+    "name": "Sandstone Tribal Long Tote",
+    "shortDescription": "Sand, Teal & Charcoal",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/long-tote-sandstone-tribal.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/long-tote-back-detail.jpg",
+      "/products/long-tote-dimensions-detail.png"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "sandstone-tribal-long-tote-ed",
+        "label": "Sandstone Tribal Long Tote",
+        "subLabel": "Sand, Teal & Charcoal",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Sandstone Tribal Long Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Sandstone Tribal Long Tote (Sand, Teal & Charcoal). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Sandstone Tribal Long Tote woven jacquard tote bag"
+  },
+  {
+    "id": "olive-stripe-long-tote",
+    "slug": "olive-stripe-long-tote",
+    "name": "Olive Stripe Long Tote",
+    "shortDescription": "Olive & Warm Stone",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/long-tote-olive-stripe.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/long-tote-back-detail.jpg",
+      "/products/long-tote-dimensions-detail.png"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "olive-stripe-long-tote-ed",
+        "label": "Olive Stripe Long Tote",
+        "subLabel": "Olive & Warm Stone",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Olive Stripe Long Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Olive Stripe Long Tote (Olive & Warm Stone). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Olive Stripe Long Tote woven jacquard tote bag"
+  },
+  {
+    "id": "riviera-stripe-long-tote",
+    "slug": "riviera-stripe-long-tote",
+    "name": "Riviera Stripe Long Tote",
+    "shortDescription": "Ochre & Slate Blue",
+    "description": "Spacious woven jacquard tote with golden-finish dual top-zip compartments, interior zip pocket, rear quick-access zip pocket, and reinforced tan leatherette base and shoulder straps.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/long-tote-riviera-stripe.jpg",
+      "/products/tote-open-detail.jpg",
+      "/products/long-tote-back-detail.jpg",
+      "/products/long-tote-dimensions-detail.png"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "long-tote",
+    "bagStyleLabel": "Long Tote",
+    "tags": [
+      "Long Tote",
+      "Woven Jacquard",
+      "Dual Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "riviera-stripe-long-tote-ed",
+        "label": "Riviera Stripe Long Tote",
+        "subLabel": "Ochre & Slate Blue",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "16 in top width × 12 in height (Long Tote: 13 in × 14 in × 3.25 in base)",
+      "capacity": "Fits up to 15.6-inch laptop, daily notebook, bottle, and essentials",
+      "compartments": "2 main top-zip compartments, 1 inner zip pocket, 1 exterior rear zip pocket"
+    },
+    "seoTitle": "Riviera Stripe Long Tote | Artisan Woven Jacquard Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Riviera Stripe Long Tote (Ochre & Slate Blue). Dual top-zip compartments, inner organizer, and 1-year complimentary warranty.",
+    "altText": "AMBRÉ Riviera Stripe Long Tote woven jacquard tote bag"
+  },
+  {
+    "id": "3pt-midnight-herringbone",
+    "slug": "3pt-midnight-herringbone",
+    "name": "Midnight Herringbone 3 Partition Tote",
+    "shortDescription": "Deep Navy & Tan",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-midnight-herringbone.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": true,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-midnight-herringbone-ed",
+        "label": "Midnight Herringbone 3 Partition Tote",
+        "subLabel": "Deep Navy & Tan",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Midnight Herringbone 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Midnight Herringbone 3 Partition Tote (Deep Navy & Tan) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Midnight Herringbone 3 Partition Tote"
+  },
+  {
+    "id": "3pt-crimson-kilim-ikat",
+    "slug": "3pt-crimson-kilim-ikat",
+    "name": "Crimson Kilim Ikat 3 Partition Tote",
+    "shortDescription": "Burgundy & Ivory",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-crimson-kilim-ikat.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-crimson-kilim-ikat-ed",
+        "label": "Crimson Kilim Ikat 3 Partition Tote",
+        "subLabel": "Burgundy & Ivory",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Crimson Kilim Ikat 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Crimson Kilim Ikat 3 Partition Tote (Burgundy & Ivory) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Crimson Kilim Ikat 3 Partition Tote"
+  },
+  {
+    "id": "3pt-indigo-kantha-band",
+    "slug": "3pt-indigo-kantha-band",
+    "name": "Indigo Kantha Band 3 Partition Tote",
+    "shortDescription": "Indigo & Sand",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-indigo-kantha-band.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-indigo-kantha-band-ed",
+        "label": "Indigo Kantha Band 3 Partition Tote",
+        "subLabel": "Indigo & Sand",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Indigo Kantha Band 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Indigo Kantha Band 3 Partition Tote (Indigo & Sand) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Indigo Kantha Band 3 Partition Tote"
+  },
+  {
+    "id": "3pt-olive-pinstripe-weave",
+    "slug": "3pt-olive-pinstripe-weave",
+    "name": "Olive Pinstripe Weave 3 Partition Tote",
+    "shortDescription": "Olive, Ochre & Plum",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-olive-pinstripe-weave.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-olive-pinstripe-weave-ed",
+        "label": "Olive Pinstripe Weave 3 Partition Tote",
+        "subLabel": "Olive, Ochre & Plum",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Olive Pinstripe Weave 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Olive Pinstripe Weave 3 Partition Tote (Olive, Ochre & Plum) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Olive Pinstripe Weave 3 Partition Tote"
+  },
+  {
+    "id": "3pt-obsidian-tribal-diamond",
+    "slug": "3pt-obsidian-tribal-diamond",
+    "name": "Obsidian Tribal Diamond 3 Partition Tote",
+    "shortDescription": "Charcoal & Coral",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-obsidian-tribal-diamond.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-obsidian-tribal-diamond-ed",
+        "label": "Obsidian Tribal Diamond 3 Partition Tote",
+        "subLabel": "Charcoal & Coral",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Obsidian Tribal Diamond 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Obsidian Tribal Diamond 3 Partition Tote (Charcoal & Coral) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Obsidian Tribal Diamond 3 Partition Tote"
+  },
+  {
+    "id": "3pt-noir-chevron-weave",
+    "slug": "3pt-noir-chevron-weave",
+    "name": "Noir Chevron Weave 3 Partition Tote",
+    "shortDescription": "Black & Cream",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-noir-chevron-weave.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-noir-chevron-weave-ed",
+        "label": "Noir Chevron Weave 3 Partition Tote",
+        "subLabel": "Black & Cream",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Noir Chevron Weave 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Noir Chevron Weave 3 Partition Tote (Black & Cream) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Noir Chevron Weave 3 Partition Tote"
+  },
+  {
+    "id": "3pt-fiesta-folk-stripe",
+    "slug": "3pt-fiesta-folk-stripe",
+    "name": "Fiesta Folk Stripe 3 Partition Tote",
+    "shortDescription": "Crimson, Emerald & Gold",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-fiesta-folk-stripe.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-fiesta-folk-stripe-ed",
+        "label": "Fiesta Folk Stripe 3 Partition Tote",
+        "subLabel": "Crimson, Emerald & Gold",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Fiesta Folk Stripe 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Fiesta Folk Stripe 3 Partition Tote (Crimson, Emerald & Gold) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Fiesta Folk Stripe 3 Partition Tote"
+  },
+  {
+    "id": "3pt-berry-indigo-chevron",
+    "slug": "3pt-berry-indigo-chevron",
+    "name": "Berry Indigo Chevron 3 Partition Tote",
+    "shortDescription": "Crimson, Navy & Ivory",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-berry-indigo-chevron.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-berry-indigo-chevron-ed",
+        "label": "Berry Indigo Chevron 3 Partition Tote",
+        "subLabel": "Crimson, Navy & Ivory",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Berry Indigo Chevron 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Berry Indigo Chevron 3 Partition Tote (Crimson, Navy & Ivory) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Berry Indigo Chevron 3 Partition Tote"
+  },
+  {
+    "id": "3pt-monochrome-tile-ikat",
+    "slug": "3pt-monochrome-tile-ikat",
+    "name": "Monochrome Tile Ikat 3 Partition Tote",
+    "shortDescription": "Black & Ivory",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-monochrome-tile-ikat.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-monochrome-tile-ikat-ed",
+        "label": "Monochrome Tile Ikat 3 Partition Tote",
+        "subLabel": "Black & Ivory",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Monochrome Tile Ikat 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Monochrome Tile Ikat 3 Partition Tote (Black & Ivory) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Monochrome Tile Ikat 3 Partition Tote"
+  },
+  {
+    "id": "3pt-rosewater-chevron",
+    "slug": "3pt-rosewater-chevron",
+    "name": "Rosewater Chevron 3 Partition Tote",
+    "shortDescription": "Magenta, Rose & Cream",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-rosewater-chevron.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-rosewater-chevron-ed",
+        "label": "Rosewater Chevron 3 Partition Tote",
+        "subLabel": "Magenta, Rose & Cream",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Rosewater Chevron 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Rosewater Chevron 3 Partition Tote (Magenta, Rose & Cream) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Rosewater Chevron 3 Partition Tote"
+  },
+  {
+    "id": "3pt-charcoal-kilim-medallion",
+    "slug": "3pt-charcoal-kilim-medallion",
+    "name": "Charcoal Kilim Medallion 3 Partition Tote",
+    "shortDescription": "Black & Sand",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-charcoal-kilim-medallion.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-charcoal-kilim-medallion-ed",
+        "label": "Charcoal Kilim Medallion 3 Partition Tote",
+        "subLabel": "Black & Sand",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Charcoal Kilim Medallion 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Charcoal Kilim Medallion 3 Partition Tote (Black & Sand) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Charcoal Kilim Medallion 3 Partition Tote"
+  },
+  {
+    "id": "3pt-terracotta-starburst",
+    "slug": "3pt-terracotta-starburst",
+    "name": "Terracotta Starburst 3 Partition Tote",
+    "shortDescription": "Black, Terracotta & Cream",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-terracotta-starburst.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-terracotta-starburst-ed",
+        "label": "Terracotta Starburst 3 Partition Tote",
+        "subLabel": "Black, Terracotta & Cream",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Terracotta Starburst 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Terracotta Starburst 3 Partition Tote (Black, Terracotta & Cream) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Terracotta Starburst 3 Partition Tote"
+  },
+  {
+    "id": "3pt-onyx-diamond-lattice",
+    "slug": "3pt-onyx-diamond-lattice",
+    "name": "Onyx Diamond Lattice 3 Partition Tote",
+    "shortDescription": "Black & Cream",
+    "description": "Engineered with three dedicated compartments, a central zip divider, an exterior rear zip pocket, twin tan shoulder straps, and a structured tan leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/3pt-onyx-diamond-lattice.jpg",
+      "/products/3pt-open-detail.jpg",
+      "/products/3pt-back-detail.jpg",
+      "/products/3pt-bottom-detail.jpg",
+      "/products/3pt-straps-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "3-partition-tote",
+    "bagStyleLabel": "3 Partition Tote",
+    "tags": [
+      "3 Partition Tote",
+      "Structured Organizer",
+      "Woven Jacquard"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "3pt-onyx-diamond-lattice-ed",
+        "label": "Onyx Diamond Lattice 3 Partition Tote",
+        "subLabel": "Black & Cream",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "3-compartment structured layout with central zip divider and rear zip pocket",
+      "materials": "Woven jacquard body with structured tan leatherette base and twin shoulder straps"
+    },
+    "seoTitle": "Onyx Diamond Lattice 3 Partition Tote | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Onyx Diamond Lattice 3 Partition Tote (Black & Cream) with 3 partitioned compartments, central zip divider, and 1-year warranty.",
+    "altText": "AMBRÉ Onyx Diamond Lattice 3 Partition Tote"
+  },
+  {
+    "id": "sling-royal-teal-ikat",
+    "slug": "sling-royal-teal-ikat",
+    "name": "Royal Teal Ikat Sling Handbag",
+    "shortDescription": "Navy, Teal & Tan",
+    "description": "Convertible shoulder and crossbody sling handbag pairing tan leatherette side panels with a detachable adjustable sling strap, double zip compartments, quick-access rear pocket, and wipe-clean leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/sling-royal-teal-ikat.jpg",
+      "/products/sling-open-detail.jpg",
+      "/products/sling-back-detail.jpg",
+      "/products/sling-bottom-detail.jpg",
+      "/products/sling-model-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "sling-handbag",
+    "bagStyleLabel": "Sling Handbag",
+    "tags": [
+      "Sling Handbag",
+      "Convertible Strap",
+      "Double Zip"
+    ],
+    "featured": true,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "sling-royal-teal-ikat-ed",
+        "label": "Royal Teal Ikat Sling Handbag",
+        "subLabel": "Navy, Teal & Tan",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "Double zip compartment, rear quick-access zip pocket",
+      "materials": "Woven jacquard with tan leatherette side panels, detachable strap, and wipe-clean base"
+    },
+    "seoTitle": "Royal Teal Ikat Sling Handbag | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Royal Teal Ikat Sling Handbag (Navy, Teal & Tan) with convertible shoulder/sling strap, double zip compartments, and 1-year warranty.",
+    "altText": "AMBRÉ Royal Teal Ikat Sling Handbag"
+  },
+  {
+    "id": "sling-taupe-botanical-leaf",
+    "slug": "sling-taupe-botanical-leaf",
+    "name": "Taupe Botanical Leaf Sling Handbag",
+    "shortDescription": "Warm Taupe & Cream",
+    "description": "Convertible shoulder and crossbody sling handbag pairing tan leatherette side panels with a detachable adjustable sling strap, double zip compartments, quick-access rear pocket, and wipe-clean leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/sling-taupe-botanical-leaf.jpg",
+      "/products/sling-open-detail.jpg",
+      "/products/sling-back-detail.jpg",
+      "/products/sling-bottom-detail.jpg",
+      "/products/sling-model-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "sling-handbag",
+    "bagStyleLabel": "Sling Handbag",
+    "tags": [
+      "Sling Handbag",
+      "Convertible Strap",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "sling-taupe-botanical-leaf-ed",
+        "label": "Taupe Botanical Leaf Sling Handbag",
+        "subLabel": "Warm Taupe & Cream",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "Double zip compartment, rear quick-access zip pocket",
+      "materials": "Woven jacquard with tan leatherette side panels, detachable strap, and wipe-clean base"
+    },
+    "seoTitle": "Taupe Botanical Leaf Sling Handbag | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Taupe Botanical Leaf Sling Handbag (Warm Taupe & Cream) with convertible shoulder/sling strap, double zip compartments, and 1-year warranty.",
+    "altText": "AMBRÉ Taupe Botanical Leaf Sling Handbag"
+  },
+  {
+    "id": "sling-emerald-poppy-floral",
+    "slug": "sling-emerald-poppy-floral",
+    "name": "Emerald Poppy Floral Sling Handbag",
+    "shortDescription": "Forest Green & Ochre",
+    "description": "Convertible shoulder and crossbody sling handbag pairing tan leatherette side panels with a detachable adjustable sling strap, double zip compartments, quick-access rear pocket, and wipe-clean leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/sling-emerald-poppy-floral.jpg",
+      "/products/sling-open-detail.jpg",
+      "/products/sling-back-detail.jpg",
+      "/products/sling-bottom-detail.jpg",
+      "/products/sling-model-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "sling-handbag",
+    "bagStyleLabel": "Sling Handbag",
+    "tags": [
+      "Sling Handbag",
+      "Convertible Strap",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "sling-emerald-poppy-floral-ed",
+        "label": "Emerald Poppy Floral Sling Handbag",
+        "subLabel": "Forest Green & Ochre",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "Double zip compartment, rear quick-access zip pocket",
+      "materials": "Woven jacquard with tan leatherette side panels, detachable strap, and wipe-clean base"
+    },
+    "seoTitle": "Emerald Poppy Floral Sling Handbag | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Emerald Poppy Floral Sling Handbag (Forest Green & Ochre) with convertible shoulder/sling strap, double zip compartments, and 1-year warranty.",
+    "altText": "AMBRÉ Emerald Poppy Floral Sling Handbag"
+  },
+  {
+    "id": "sling-obsidian-ikat-dash",
+    "slug": "sling-obsidian-ikat-dash",
+    "name": "Obsidian Ikat Dash Sling Handbag",
+    "shortDescription": "Charcoal, Ivory & Gold",
+    "description": "Convertible shoulder and crossbody sling handbag pairing tan leatherette side panels with a detachable adjustable sling strap, double zip compartments, quick-access rear pocket, and wipe-clean leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/sling-obsidian-ikat-dash.jpg",
+      "/products/sling-open-detail.jpg",
+      "/products/sling-back-detail.jpg",
+      "/products/sling-bottom-detail.jpg",
+      "/products/sling-model-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "sling-handbag",
+    "bagStyleLabel": "Sling Handbag",
+    "tags": [
+      "Sling Handbag",
+      "Convertible Strap",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "sling-obsidian-ikat-dash-ed",
+        "label": "Obsidian Ikat Dash Sling Handbag",
+        "subLabel": "Charcoal, Ivory & Gold",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "Double zip compartment, rear quick-access zip pocket",
+      "materials": "Woven jacquard with tan leatherette side panels, detachable strap, and wipe-clean base"
+    },
+    "seoTitle": "Obsidian Ikat Dash Sling Handbag | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Obsidian Ikat Dash Sling Handbag (Charcoal, Ivory & Gold) with convertible shoulder/sling strap, double zip compartments, and 1-year warranty.",
+    "altText": "AMBRÉ Obsidian Ikat Dash Sling Handbag"
+  },
+  {
+    "id": "sling-sage-tulip-bloom",
+    "slug": "sling-sage-tulip-bloom",
+    "name": "Sage Tulip Bloom Sling Handbag",
+    "shortDescription": "Soft Sage & Ivory",
+    "description": "Convertible shoulder and crossbody sling handbag pairing tan leatherette side panels with a detachable adjustable sling strap, double zip compartments, quick-access rear pocket, and wipe-clean leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/sling-sage-tulip-bloom.jpg",
+      "/products/sling-open-detail.jpg",
+      "/products/sling-back-detail.jpg",
+      "/products/sling-bottom-detail.jpg",
+      "/products/sling-model-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "sling-handbag",
+    "bagStyleLabel": "Sling Handbag",
+    "tags": [
+      "Sling Handbag",
+      "Convertible Strap",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "sling-sage-tulip-bloom-ed",
+        "label": "Sage Tulip Bloom Sling Handbag",
+        "subLabel": "Soft Sage & Ivory",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "Double zip compartment, rear quick-access zip pocket",
+      "materials": "Woven jacquard with tan leatherette side panels, detachable strap, and wipe-clean base"
+    },
+    "seoTitle": "Sage Tulip Bloom Sling Handbag | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Sage Tulip Bloom Sling Handbag (Soft Sage & Ivory) with convertible shoulder/sling strap, double zip compartments, and 1-year warranty.",
+    "altText": "AMBRÉ Sage Tulip Bloom Sling Handbag"
+  },
+  {
+    "id": "sling-sky-meadow-daisy",
+    "slug": "sling-sky-meadow-daisy",
+    "name": "Sky Meadow Daisy Sling Handbag",
+    "shortDescription": "Ice Blue & Mustard",
+    "description": "Convertible shoulder and crossbody sling handbag pairing tan leatherette side panels with a detachable adjustable sling strap, double zip compartments, quick-access rear pocket, and wipe-clean leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/sling-sky-meadow-daisy.jpg",
+      "/products/sling-open-detail.jpg",
+      "/products/sling-back-detail.jpg",
+      "/products/sling-bottom-detail.jpg",
+      "/products/sling-model-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "sling-handbag",
+    "bagStyleLabel": "Sling Handbag",
+    "tags": [
+      "Sling Handbag",
+      "Convertible Strap",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "sling-sky-meadow-daisy-ed",
+        "label": "Sky Meadow Daisy Sling Handbag",
+        "subLabel": "Ice Blue & Mustard",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "Double zip compartment, rear quick-access zip pocket",
+      "materials": "Woven jacquard with tan leatherette side panels, detachable strap, and wipe-clean base"
+    },
+    "seoTitle": "Sky Meadow Daisy Sling Handbag | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Sky Meadow Daisy Sling Handbag (Ice Blue & Mustard) with convertible shoulder/sling strap, double zip compartments, and 1-year warranty.",
+    "altText": "AMBRÉ Sky Meadow Daisy Sling Handbag"
+  },
+  {
+    "id": "sling-indigo-shibori-leaf",
+    "slug": "sling-indigo-shibori-leaf",
+    "name": "Indigo Shibori Leaf Sling Handbag",
+    "shortDescription": "Indigo & Ice Blue",
+    "description": "Convertible shoulder and crossbody sling handbag pairing tan leatherette side panels with a detachable adjustable sling strap, double zip compartments, quick-access rear pocket, and wipe-clean leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/sling-indigo-shibori-leaf.jpg",
+      "/products/sling-open-detail.jpg",
+      "/products/sling-back-detail.jpg",
+      "/products/sling-bottom-detail.jpg",
+      "/products/sling-model-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "sling-handbag",
+    "bagStyleLabel": "Sling Handbag",
+    "tags": [
+      "Sling Handbag",
+      "Convertible Strap",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "sling-indigo-shibori-leaf-ed",
+        "label": "Indigo Shibori Leaf Sling Handbag",
+        "subLabel": "Indigo & Ice Blue",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "Double zip compartment, rear quick-access zip pocket",
+      "materials": "Woven jacquard with tan leatherette side panels, detachable strap, and wipe-clean base"
+    },
+    "seoTitle": "Indigo Shibori Leaf Sling Handbag | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Indigo Shibori Leaf Sling Handbag (Indigo & Ice Blue) with convertible shoulder/sling strap, double zip compartments, and 1-year warranty.",
+    "altText": "AMBRÉ Indigo Shibori Leaf Sling Handbag"
+  },
+  {
+    "id": "sling-noir-paisley-heritage",
+    "slug": "sling-noir-paisley-heritage",
+    "name": "Noir Paisley Heritage Sling Handbag",
+    "shortDescription": "Black, Crimson & Gold",
+    "description": "Convertible shoulder and crossbody sling handbag pairing tan leatherette side panels with a detachable adjustable sling strap, double zip compartments, quick-access rear pocket, and wipe-clean leatherette base.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/sling-noir-paisley-heritage.jpg",
+      "/products/sling-open-detail.jpg",
+      "/products/sling-back-detail.jpg",
+      "/products/sling-bottom-detail.jpg",
+      "/products/sling-model-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "sling-handbag",
+    "bagStyleLabel": "Sling Handbag",
+    "tags": [
+      "Sling Handbag",
+      "Convertible Strap",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "sling-noir-paisley-heritage-ed",
+        "label": "Noir Paisley Heritage Sling Handbag",
+        "subLabel": "Black, Crimson & Gold",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "Double zip compartment, rear quick-access zip pocket",
+      "materials": "Woven jacquard with tan leatherette side panels, detachable strap, and wipe-clean base"
+    },
+    "seoTitle": "Noir Paisley Heritage Sling Handbag | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Noir Paisley Heritage Sling Handbag (Black, Crimson & Gold) with convertible shoulder/sling strap, double zip compartments, and 1-year warranty.",
+    "altText": "AMBRÉ Noir Paisley Heritage Sling Handbag"
+  },
+  {
+    "id": "duffle-navy-chevron",
+    "slug": "duffle-navy-chevron",
+    "name": "Navy Chevron Mini Duffle Sling",
+    "shortDescription": "Navy, Cream & Espresso",
+    "description": "Measuring 8.5 × 6 × 3 inches, the AMBRÉ Mini Duffle Sling pairs a structured espresso-piped envelope flap with two full-length zip compartments, a rear slip pocket, and an adjustable crossbody strap.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/duffle-navy-chevron.jpg",
+      "/products/duffle-open-detail.jpg",
+      "/products/duffle-back-detail.jpg",
+      "/products/duffle-side-detail.jpg",
+      "/products/duffle-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "mini-duffle-sling",
+    "bagStyleLabel": "Mini Duffle Sling",
+    "tags": [
+      "Mini Duffle Sling",
+      "Crossbody",
+      "Double Zip"
+    ],
+    "featured": true,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "duffle-navy-chevron-ed",
+        "label": "Navy Chevron Mini Duffle Sling",
+        "subLabel": "Navy, Cream & Espresso",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "8.5 in width × 6 in height × 3 in depth",
+      "compartments": "Magnetic envelope flap, 2 full-length zip compartments, rear slip pocket"
+    },
+    "seoTitle": "Navy Chevron Mini Duffle Sling | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Navy Chevron Mini Duffle Sling (Navy, Cream & Espresso). Compact 8.5x6x3 inch crossbody sling with twin zippers and 1-year warranty.",
+    "altText": "AMBRÉ Navy Chevron Mini Duffle Sling"
+  },
+  {
+    "id": "duffle-crimson-kilim-ikat",
+    "slug": "duffle-crimson-kilim-ikat",
+    "name": "Crimson Kilim Ikat Mini Duffle Sling",
+    "shortDescription": "Burgundy & Ivory",
+    "description": "Measuring 8.5 × 6 × 3 inches, the AMBRÉ Mini Duffle Sling pairs a structured espresso-piped envelope flap with two full-length zip compartments, a rear slip pocket, and an adjustable crossbody strap.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/duffle-crimson-kilim-ikat.jpg",
+      "/products/duffle-open-detail.jpg",
+      "/products/duffle-back-detail.jpg",
+      "/products/duffle-side-detail.jpg",
+      "/products/duffle-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "mini-duffle-sling",
+    "bagStyleLabel": "Mini Duffle Sling",
+    "tags": [
+      "Mini Duffle Sling",
+      "Crossbody",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "duffle-crimson-kilim-ikat-ed",
+        "label": "Crimson Kilim Ikat Mini Duffle Sling",
+        "subLabel": "Burgundy & Ivory",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "8.5 in width × 6 in height × 3 in depth",
+      "compartments": "Magnetic envelope flap, 2 full-length zip compartments, rear slip pocket"
+    },
+    "seoTitle": "Crimson Kilim Ikat Mini Duffle Sling | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Crimson Kilim Ikat Mini Duffle Sling (Burgundy & Ivory). Compact 8.5x6x3 inch crossbody sling with twin zippers and 1-year warranty.",
+    "altText": "AMBRÉ Crimson Kilim Ikat Mini Duffle Sling"
+  },
+  {
+    "id": "duffle-heritage-ribbon-stripe",
+    "slug": "duffle-heritage-ribbon-stripe",
+    "name": "Heritage Ribbon Stripe Mini Duffle Sling",
+    "shortDescription": "Crimson, Ochre & Onyx",
+    "description": "Measuring 8.5 × 6 × 3 inches, the AMBRÉ Mini Duffle Sling pairs a structured espresso-piped envelope flap with two full-length zip compartments, a rear slip pocket, and an adjustable crossbody strap.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/duffle-heritage-ribbon-stripe.jpg",
+      "/products/duffle-open-detail.jpg",
+      "/products/duffle-back-detail.jpg",
+      "/products/duffle-side-detail.jpg",
+      "/products/duffle-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "mini-duffle-sling",
+    "bagStyleLabel": "Mini Duffle Sling",
+    "tags": [
+      "Mini Duffle Sling",
+      "Crossbody",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "duffle-heritage-ribbon-stripe-ed",
+        "label": "Heritage Ribbon Stripe Mini Duffle Sling",
+        "subLabel": "Crimson, Ochre & Onyx",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "8.5 in width × 6 in height × 3 in depth",
+      "compartments": "Magnetic envelope flap, 2 full-length zip compartments, rear slip pocket"
+    },
+    "seoTitle": "Heritage Ribbon Stripe Mini Duffle Sling | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Heritage Ribbon Stripe Mini Duffle Sling (Crimson, Ochre & Onyx). Compact 8.5x6x3 inch crossbody sling with twin zippers and 1-year warranty.",
+    "altText": "AMBRÉ Heritage Ribbon Stripe Mini Duffle Sling"
+  },
+  {
+    "id": "duffle-sandstone-kilim",
+    "slug": "duffle-sandstone-kilim",
+    "name": "Sandstone Kilim Mini Duffle Sling",
+    "shortDescription": "Cream, Espresso & Crimson",
+    "description": "Measuring 8.5 × 6 × 3 inches, the AMBRÉ Mini Duffle Sling pairs a structured espresso-piped envelope flap with two full-length zip compartments, a rear slip pocket, and an adjustable crossbody strap.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/duffle-sandstone-kilim.jpg",
+      "/products/duffle-open-detail.jpg",
+      "/products/duffle-back-detail.jpg",
+      "/products/duffle-side-detail.jpg",
+      "/products/duffle-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "mini-duffle-sling",
+    "bagStyleLabel": "Mini Duffle Sling",
+    "tags": [
+      "Mini Duffle Sling",
+      "Crossbody",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "duffle-sandstone-kilim-ed",
+        "label": "Sandstone Kilim Mini Duffle Sling",
+        "subLabel": "Cream, Espresso & Crimson",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "8.5 in width × 6 in height × 3 in depth",
+      "compartments": "Magnetic envelope flap, 2 full-length zip compartments, rear slip pocket"
+    },
+    "seoTitle": "Sandstone Kilim Mini Duffle Sling | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Sandstone Kilim Mini Duffle Sling (Cream, Espresso & Crimson). Compact 8.5x6x3 inch crossbody sling with twin zippers and 1-year warranty.",
+    "altText": "AMBRÉ Sandstone Kilim Mini Duffle Sling"
+  },
+  {
+    "id": "duffle-ochre-pinstripe",
+    "slug": "duffle-ochre-pinstripe",
+    "name": "Ochre Pinstripe Mini Duffle Sling",
+    "shortDescription": "Ochre, Plum & Sage",
+    "description": "Measuring 8.5 × 6 × 3 inches, the AMBRÉ Mini Duffle Sling pairs a structured espresso-piped envelope flap with two full-length zip compartments, a rear slip pocket, and an adjustable crossbody strap.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/duffle-ochre-pinstripe.jpg",
+      "/products/duffle-open-detail.jpg",
+      "/products/duffle-back-detail.jpg",
+      "/products/duffle-side-detail.jpg",
+      "/products/duffle-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "mini-duffle-sling",
+    "bagStyleLabel": "Mini Duffle Sling",
+    "tags": [
+      "Mini Duffle Sling",
+      "Crossbody",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "duffle-ochre-pinstripe-ed",
+        "label": "Ochre Pinstripe Mini Duffle Sling",
+        "subLabel": "Ochre, Plum & Sage",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "8.5 in width × 6 in height × 3 in depth",
+      "compartments": "Magnetic envelope flap, 2 full-length zip compartments, rear slip pocket"
+    },
+    "seoTitle": "Ochre Pinstripe Mini Duffle Sling | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Ochre Pinstripe Mini Duffle Sling (Ochre, Plum & Sage). Compact 8.5x6x3 inch crossbody sling with twin zippers and 1-year warranty.",
+    "altText": "AMBRÉ Ochre Pinstripe Mini Duffle Sling"
+  },
+  {
+    "id": "duffle-tapestry-diamond",
+    "slug": "duffle-tapestry-diamond",
+    "name": "Tapestry Diamond Mini Duffle Sling",
+    "shortDescription": "Navy, Rose & Ochre",
+    "description": "Measuring 8.5 × 6 × 3 inches, the AMBRÉ Mini Duffle Sling pairs a structured espresso-piped envelope flap with two full-length zip compartments, a rear slip pocket, and an adjustable crossbody strap.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/duffle-tapestry-diamond.jpg",
+      "/products/duffle-open-detail.jpg",
+      "/products/duffle-back-detail.jpg",
+      "/products/duffle-side-detail.jpg",
+      "/products/duffle-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "mini-duffle-sling",
+    "bagStyleLabel": "Mini Duffle Sling",
+    "tags": [
+      "Mini Duffle Sling",
+      "Crossbody",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "duffle-tapestry-diamond-ed",
+        "label": "Tapestry Diamond Mini Duffle Sling",
+        "subLabel": "Navy, Rose & Ochre",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "8.5 in width × 6 in height × 3 in depth",
+      "compartments": "Magnetic envelope flap, 2 full-length zip compartments, rear slip pocket"
+    },
+    "seoTitle": "Tapestry Diamond Mini Duffle Sling | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Tapestry Diamond Mini Duffle Sling (Navy, Rose & Ochre). Compact 8.5x6x3 inch crossbody sling with twin zippers and 1-year warranty.",
+    "altText": "AMBRÉ Tapestry Diamond Mini Duffle Sling"
+  },
+  {
+    "id": "duffle-midnight-herringbone",
+    "slug": "duffle-midnight-herringbone",
+    "name": "Midnight Herringbone Mini Duffle Sling",
+    "shortDescription": "Deep Navy & Espresso",
+    "description": "Measuring 8.5 × 6 × 3 inches, the AMBRÉ Mini Duffle Sling pairs a structured espresso-piped envelope flap with two full-length zip compartments, a rear slip pocket, and an adjustable crossbody strap.",
+    "price": 999,
+    "mrp": 1999,
+    "images": [
+      "/products/duffle-midnight-herringbone.jpg",
+      "/products/duffle-open-detail.jpg",
+      "/products/duffle-back-detail.jpg",
+      "/products/duffle-side-detail.jpg",
+      "/products/duffle-dimensions-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "mini-duffle-sling",
+    "bagStyleLabel": "Mini Duffle Sling",
+    "tags": [
+      "Mini Duffle Sling",
+      "Crossbody",
+      "Double Zip"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "duffle-midnight-herringbone-ed",
+        "label": "Midnight Herringbone Mini Duffle Sling",
+        "subLabel": "Deep Navy & Espresso",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "dimensions": "8.5 in width × 6 in height × 3 in depth",
+      "compartments": "Magnetic envelope flap, 2 full-length zip compartments, rear slip pocket"
+    },
+    "seoTitle": "Midnight Herringbone Mini Duffle Sling | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Midnight Herringbone Mini Duffle Sling (Deep Navy & Espresso). Compact 8.5x6x3 inch crossbody sling with twin zippers and 1-year warranty.",
+    "altText": "AMBRÉ Midnight Herringbone Mini Duffle Sling"
+  },
+  {
+    "id": "pocket-wallet-kilim-diamond",
+    "slug": "pocket-wallet-kilim-diamond",
+    "name": "Kilim Diamond Pocket Wallet",
+    "shortDescription": "Terracotta & Forest",
+    "description": "Compact zip-around coin and note compartment paired with a snap-tab interior holding 6 card slots and a clear ID window.",
+    "price": 499,
+    "mrp": 999,
+    "images": [
+      "/products/pocket-wallet-kilim-diamond.jpg",
+      "/products/pocket-wallet-open-detail.jpg",
+      "/products/pocket-wallet-in-pocket-detail.jpg",
+      "/products/pocket-wallet-in-hand-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "pocket-wallet",
+    "bagStyleLabel": "Pocket Wallet",
+    "tags": [
+      "Pocket Wallet",
+      "Zip-Around",
+      "6 Card Slots"
+    ],
+    "featured": true,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pocket-wallet-kilim-diamond-ed",
+        "label": "Kilim Diamond Pocket Wallet",
+        "subLabel": "Terracotta & Forest",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "6 card slots, clear ID window, snap-tab closure, zip-around coin & note section"
+    },
+    "seoTitle": "Kilim Diamond Pocket Wallet | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Kilim Diamond Pocket Wallet (Terracotta & Forest) with 6 card slots, clear ID window, and zip-around coin pocket.",
+    "altText": "AMBRÉ Kilim Diamond Pocket Wallet"
+  },
+  {
+    "id": "pocket-wallet-crimson-heritage",
+    "slug": "pocket-wallet-crimson-heritage",
+    "name": "Crimson Heritage Pocket Wallet",
+    "shortDescription": "Obsidian & Crimson",
+    "description": "Compact zip-around coin and note compartment paired with a snap-tab interior holding 6 card slots and a clear ID window.",
+    "price": 499,
+    "mrp": 999,
+    "images": [
+      "/products/pocket-wallet-crimson-heritage.jpg",
+      "/products/pocket-wallet-open-detail.jpg",
+      "/products/pocket-wallet-in-pocket-detail.jpg",
+      "/products/pocket-wallet-in-hand-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "pocket-wallet",
+    "bagStyleLabel": "Pocket Wallet",
+    "tags": [
+      "Pocket Wallet",
+      "Zip-Around",
+      "6 Card Slots"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pocket-wallet-crimson-heritage-ed",
+        "label": "Crimson Heritage Pocket Wallet",
+        "subLabel": "Obsidian & Crimson",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "6 card slots, clear ID window, snap-tab closure, zip-around coin & note section"
+    },
+    "seoTitle": "Crimson Heritage Pocket Wallet | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Crimson Heritage Pocket Wallet (Obsidian & Crimson) with 6 card slots, clear ID window, and zip-around coin pocket.",
+    "altText": "AMBRÉ Crimson Heritage Pocket Wallet"
+  },
+  {
+    "id": "pocket-wallet-scarlet-botanical",
+    "slug": "pocket-wallet-scarlet-botanical",
+    "name": "Scarlet Botanical Pocket Wallet",
+    "shortDescription": "Ivory & Scarlet",
+    "description": "Compact zip-around coin and note compartment paired with a snap-tab interior holding 6 card slots and a clear ID window.",
+    "price": 499,
+    "mrp": 999,
+    "images": [
+      "/products/pocket-wallet-scarlet-botanical.jpg",
+      "/products/pocket-wallet-open-detail.jpg",
+      "/products/pocket-wallet-in-pocket-detail.jpg",
+      "/products/pocket-wallet-in-hand-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "pocket-wallet",
+    "bagStyleLabel": "Pocket Wallet",
+    "tags": [
+      "Pocket Wallet",
+      "Zip-Around",
+      "6 Card Slots"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pocket-wallet-scarlet-botanical-ed",
+        "label": "Scarlet Botanical Pocket Wallet",
+        "subLabel": "Ivory & Scarlet",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "6 card slots, clear ID window, snap-tab closure, zip-around coin & note section"
+    },
+    "seoTitle": "Scarlet Botanical Pocket Wallet | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Scarlet Botanical Pocket Wallet (Ivory & Scarlet) with 6 card slots, clear ID window, and zip-around coin pocket.",
+    "altText": "AMBRÉ Scarlet Botanical Pocket Wallet"
+  },
+  {
+    "id": "pocket-wallet-indigo-elephant",
+    "slug": "pocket-wallet-indigo-elephant",
+    "name": "Indigo Elephant Pocket Wallet",
+    "shortDescription": "Indigo & Natural",
+    "description": "Compact zip-around coin and note compartment paired with a snap-tab interior holding 6 card slots and a clear ID window.",
+    "price": 499,
+    "mrp": 999,
+    "images": [
+      "/products/pocket-wallet-indigo-elephant.jpg",
+      "/products/pocket-wallet-open-detail.jpg",
+      "/products/pocket-wallet-in-pocket-detail.jpg",
+      "/products/pocket-wallet-in-hand-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "pocket-wallet",
+    "bagStyleLabel": "Pocket Wallet",
+    "tags": [
+      "Pocket Wallet",
+      "Zip-Around",
+      "6 Card Slots"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pocket-wallet-indigo-elephant-ed",
+        "label": "Indigo Elephant Pocket Wallet",
+        "subLabel": "Indigo & Natural",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "6 card slots, clear ID window, snap-tab closure, zip-around coin & note section"
+    },
+    "seoTitle": "Indigo Elephant Pocket Wallet | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Indigo Elephant Pocket Wallet (Indigo & Natural) with 6 card slots, clear ID window, and zip-around coin pocket.",
+    "altText": "AMBRÉ Indigo Elephant Pocket Wallet"
+  },
+  {
+    "id": "pocket-wallet-jaipur-medallion",
+    "slug": "pocket-wallet-jaipur-medallion",
+    "name": "Jaipur Medallion Pocket Wallet",
+    "shortDescription": "Crimson & Aqua",
+    "description": "Compact zip-around coin and note compartment paired with a snap-tab interior holding 6 card slots and a clear ID window.",
+    "price": 499,
+    "mrp": 999,
+    "images": [
+      "/products/pocket-wallet-jaipur-medallion.jpg",
+      "/products/pocket-wallet-open-detail.jpg",
+      "/products/pocket-wallet-in-pocket-detail.jpg",
+      "/products/pocket-wallet-in-hand-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "pocket-wallet",
+    "bagStyleLabel": "Pocket Wallet",
+    "tags": [
+      "Pocket Wallet",
+      "Zip-Around",
+      "6 Card Slots"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pocket-wallet-jaipur-medallion-ed",
+        "label": "Jaipur Medallion Pocket Wallet",
+        "subLabel": "Crimson & Aqua",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "6 card slots, clear ID window, snap-tab closure, zip-around coin & note section"
+    },
+    "seoTitle": "Jaipur Medallion Pocket Wallet | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Jaipur Medallion Pocket Wallet (Crimson & Aqua) with 6 card slots, clear ID window, and zip-around coin pocket.",
+    "altText": "AMBRÉ Jaipur Medallion Pocket Wallet"
+  },
+  {
+    "id": "pocket-wallet-prism-geometric",
+    "slug": "pocket-wallet-prism-geometric",
+    "name": "Prism Geometric Pocket Wallet",
+    "shortDescription": "Teal & Tangerine",
+    "description": "Compact zip-around coin and note compartment paired with a snap-tab interior holding 6 card slots and a clear ID window.",
+    "price": 499,
+    "mrp": 999,
+    "images": [
+      "/products/pocket-wallet-prism-geometric.jpg",
+      "/products/pocket-wallet-open-detail.jpg",
+      "/products/pocket-wallet-in-pocket-detail.jpg",
+      "/products/pocket-wallet-in-hand-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "pocket-wallet",
+    "bagStyleLabel": "Pocket Wallet",
+    "tags": [
+      "Pocket Wallet",
+      "Zip-Around",
+      "6 Card Slots"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pocket-wallet-prism-geometric-ed",
+        "label": "Prism Geometric Pocket Wallet",
+        "subLabel": "Teal & Tangerine",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "6 card slots, clear ID window, snap-tab closure, zip-around coin & note section"
+    },
+    "seoTitle": "Prism Geometric Pocket Wallet | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Prism Geometric Pocket Wallet (Teal & Tangerine) with 6 card slots, clear ID window, and zip-around coin pocket.",
+    "altText": "AMBRÉ Prism Geometric Pocket Wallet"
+  },
+  {
+    "id": "pocket-wallet-noir-botanical",
+    "slug": "pocket-wallet-noir-botanical",
+    "name": "Noir Botanical Pocket Wallet",
+    "shortDescription": "Charcoal & Cream",
+    "description": "Compact zip-around coin and note compartment paired with a snap-tab interior holding 6 card slots and a clear ID window.",
+    "price": 499,
+    "mrp": 999,
+    "images": [
+      "/products/pocket-wallet-noir-botanical.jpg",
+      "/products/pocket-wallet-open-detail.jpg",
+      "/products/pocket-wallet-in-pocket-detail.jpg",
+      "/products/pocket-wallet-in-hand-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "pocket-wallet",
+    "bagStyleLabel": "Pocket Wallet",
+    "tags": [
+      "Pocket Wallet",
+      "Zip-Around",
+      "6 Card Slots"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pocket-wallet-noir-botanical-ed",
+        "label": "Noir Botanical Pocket Wallet",
+        "subLabel": "Charcoal & Cream",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "6 card slots, clear ID window, snap-tab closure, zip-around coin & note section"
+    },
+    "seoTitle": "Noir Botanical Pocket Wallet | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Noir Botanical Pocket Wallet (Charcoal & Cream) with 6 card slots, clear ID window, and zip-around coin pocket.",
+    "altText": "AMBRÉ Noir Botanical Pocket Wallet"
+  },
+  {
+    "id": "pocket-wallet-riviera-chevron",
+    "slug": "pocket-wallet-riviera-chevron",
+    "name": "Riviera Chevron Pocket Wallet",
+    "shortDescription": "Teal, Coral & Mustard",
+    "description": "Compact zip-around coin and note compartment paired with a snap-tab interior holding 6 card slots and a clear ID window.",
+    "price": 499,
+    "mrp": 999,
+    "images": [
+      "/products/pocket-wallet-riviera-chevron.jpg",
+      "/products/pocket-wallet-open-detail.jpg",
+      "/products/pocket-wallet-in-pocket-detail.jpg",
+      "/products/pocket-wallet-in-hand-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "pocket-wallet",
+    "bagStyleLabel": "Pocket Wallet",
+    "tags": [
+      "Pocket Wallet",
+      "Zip-Around",
+      "6 Card Slots"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pocket-wallet-riviera-chevron-ed",
+        "label": "Riviera Chevron Pocket Wallet",
+        "subLabel": "Teal, Coral & Mustard",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "6 card slots, clear ID window, snap-tab closure, zip-around coin & note section"
+    },
+    "seoTitle": "Riviera Chevron Pocket Wallet | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Riviera Chevron Pocket Wallet (Teal, Coral & Mustard) with 6 card slots, clear ID window, and zip-around coin pocket.",
+    "altText": "AMBRÉ Riviera Chevron Pocket Wallet"
+  },
+  {
+    "id": "pocket-wallet-sunset-chevron",
+    "slug": "pocket-wallet-sunset-chevron",
+    "name": "Sunset Chevron Pocket Wallet",
+    "shortDescription": "Coral & Amber",
+    "description": "Compact zip-around coin and note compartment paired with a snap-tab interior holding 6 card slots and a clear ID window.",
+    "price": 499,
+    "mrp": 999,
+    "images": [
+      "/products/pocket-wallet-sunset-chevron.jpg",
+      "/products/pocket-wallet-open-detail.jpg",
+      "/products/pocket-wallet-in-pocket-detail.jpg",
+      "/products/pocket-wallet-in-hand-detail.jpg"
+    ],
+    "category": "women-bags",
+    "categoryLabel": "Women's Bags",
+    "bagStyle": "pocket-wallet",
+    "bagStyleLabel": "Pocket Wallet",
+    "tags": [
+      "Pocket Wallet",
+      "Zip-Around",
+      "6 Card Slots"
+    ],
+    "featured": false,
+    "bestseller": false,
+    "availability": "in_stock",
+    "variants": [
+      {
+        "id": "pocket-wallet-sunset-chevron-ed",
+        "label": "Sunset Chevron Pocket Wallet",
+        "subLabel": "Coral & Amber",
+        "availability": "in_stock"
+      }
+    ],
+    "specs": {
+      "compartments": "6 card slots, clear ID window, snap-tab closure, zip-around coin & note section"
+    },
+    "seoTitle": "Sunset Chevron Pocket Wallet | AMBRÉ",
+    "seoDescription": "Shop AMBRÉ Sunset Chevron Pocket Wallet (Coral & Amber) with 6 card slots, clear ID window, and zip-around coin pocket.",
+    "altText": "AMBRÉ Sunset Chevron Pocket Wallet"
+  }
+]
