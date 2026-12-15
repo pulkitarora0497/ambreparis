@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { ProductCard } from "@/components/ProductCard";
 import { useCart } from "@/context/CartContext";
+import { getCraftCapacityProfile } from "@/data/craftCapacity";
 import { useHorizontalCarousel } from "@/hooks/useHorizontalCarousel";
 import { trackBeginCheckout, trackViewItem } from "@/lib/analytics";
 import {
@@ -22,7 +23,34 @@ import {
   formatINR,
   isValidPinCode,
 } from "@/lib/format";
-import type { Product } from "@/types/product";
+import type { FragranceNotes, Product, ProductSpecs } from "@/types/product";
+
+const PERFUME_NOTE_TIERS = [
+  { key: "top", label: "Top Notes", role: "Opening" },
+  { key: "mid", label: "Mid Notes", role: "Heart" },
+  { key: "base", label: "Base Notes", role: "Dry-Down" },
+] as const;
+
+function getFragranceNotes(specs?: ProductSpecs): FragranceNotes | null {
+  if (!specs) return null;
+  if (specs.fragranceNotes) return specs.fragranceNotes;
+  if (!specs.notes) return null;
+
+  const parseSegment = (pattern: RegExp): string[] => {
+    const match = specs.notes?.match(pattern);
+    if (!match?.[1]) return [];
+    return match[1]
+      .split(/\s*(?:&|,|·)\s*/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+  };
+
+  const top = parseSegment(/Top:\s*([^.]+)/i);
+  const mid = parseSegment(/(?:Mid|Heart):\s*([^.]+)/i);
+  const base = parseSegment(/Base:\s*([^.]+)/i);
+
+  return top.length || mid.length || base.length ? { top, mid, base } : null;
+}
 
 interface ProductDetailClientProps {
   product: Product;
@@ -71,6 +99,9 @@ export function ProductDetailClient({
   const discount = calculateDiscountPercent(product.price, product.mrp);
   const isInStock = product.availability === "in_stock";
   const defaultVariant = product.variants?.[0];
+  const isPerfume = product.category === "perfumes";
+  const fragranceNotes = isPerfume ? getFragranceNotes(product.specs) : null;
+  const craftCapacity = getCraftCapacityProfile(product);
 
   const handleAddToCart = () => {
     addToCart(product, {
@@ -441,20 +472,99 @@ export function ProductDetailClient({
             <div className="border-t border-light-outline divide-y divide-light-outline">
               <details open className="py-gutter-md group">
                 <summary className="flex items-center justify-between cursor-pointer list-none font-title text-title-sm text-light-on-surface">
-                  <span>Product Details &amp; Specifications</span>
+                  <span>
+                    {isPerfume
+                      ? "Fragrance Notes & Ingredients"
+                      : "Product Details & Specifications"}
+                  </span>
                   <ChevronDown
                     className="w-4 h-4 text-light-on-surface-muted group-open:rotate-180 transition-transform"
                     strokeWidth={1.5}
                     aria-hidden="true"
                   />
                 </summary>
-                <div className="pt-gutter-sm font-body text-body-sm text-light-on-surface-muted flex flex-col gap-gutter-xs">
-                  {product.specs?.notes && <p>{product.specs.notes}</p>}
-                  {product.specs?.dimensions && <p>{product.specs.dimensions}</p>}
-                  {product.specs?.capacity && <p>{product.specs.capacity}</p>}
-                  {product.specs?.compartments && <p>{product.specs.compartments}</p>}
-                  {product.specs?.materials && <p>{product.specs.materials}</p>}
-                </div>
+                {isPerfume && fragranceNotes ? (
+                  <div className="pt-gutter-md flex flex-col gap-gutter-md">
+                    <div className="flex items-center justify-between gap-gutter-sm">
+                      <span className="font-label text-[10.5px] sm:text-[11px] leading-4 uppercase tracking-widest text-champagne-dark whitespace-nowrap">
+                        Olfactory Notes
+                      </span>
+                      <span className="font-label text-[10.5px] sm:text-[11px] leading-4 uppercase tracking-wider text-light-on-surface-muted whitespace-nowrap">
+                        Top · Mid · Base
+                      </span>
+                    </div>
+
+                    <div className="border border-light-outline bg-light-surface-secondary divide-y divide-light-outline">
+                      {PERFUME_NOTE_TIERS.map((tier) => {
+                        const tierNotes = fragranceNotes[tier.key];
+                        if (!tierNotes.length) return null;
+                        return (
+                          <div
+                            key={tier.key}
+                            className="grid grid-cols-[112px_1fr] sm:grid-cols-[124px_1fr] items-stretch"
+                          >
+                            <div className="px-3 sm:px-gutter-md py-3 border-r border-light-outline flex flex-col justify-center">
+                              <span className="font-label text-label-sm uppercase tracking-wider text-light-on-surface whitespace-nowrap">
+                                {tier.label}
+                              </span>
+                              <span className="font-body text-[11px] leading-4 text-light-on-surface-muted">
+                                {tier.role}
+                              </span>
+                            </div>
+                            <div className="px-3 sm:px-gutter-md py-3 flex flex-wrap items-center gap-1.5">
+                              {tierNotes.map((note) => (
+                                <span
+                                  key={note}
+                                  className="inline-flex items-center border border-light-outline bg-light-surface px-2.5 py-1 font-body text-body-sm text-light-on-surface"
+                                >
+                                  {note}
+                                </span>
+                              ))}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+
+                    <div className="grid grid-cols-2 gap-px bg-light-outline border border-light-outline">
+                      {[
+                        {
+                          label: "Concentration",
+                          value: defaultVariant?.subLabel || "Extrait de Parfum",
+                        },
+                        {
+                          label: "Volume",
+                          value: product.specs?.capacity || "100 ml / 3.4 fl oz",
+                        },
+                        {
+                          label: "Ingredients",
+                          value: "Fine French Perfume Oils",
+                        },
+                        {
+                          label: "Flacon",
+                          value: "Heavy Architectural Glass",
+                        },
+                      ].map((spec) => (
+                        <div key={spec.label} className="bg-light-surface p-3 flex flex-col gap-0.5">
+                          <span className="font-label text-[11px] leading-4 uppercase tracking-wider text-light-on-surface-muted">
+                            {spec.label}
+                          </span>
+                          <span className="font-body text-body-sm text-light-on-surface">
+                            {spec.value}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ) : (
+                  <div className="pt-gutter-sm font-body text-body-sm text-light-on-surface-muted flex flex-col gap-gutter-xs">
+                    {product.specs?.notes && <p>{product.specs.notes}</p>}
+                    {product.specs?.dimensions && <p>{product.specs.dimensions}</p>}
+                    {product.specs?.capacity && <p>{product.specs.capacity}</p>}
+                    {product.specs?.compartments && <p>{product.specs.compartments}</p>}
+                    {product.specs?.materials && <p>{product.specs.materials}</p>}
+                  </div>
+                )}
               </details>
 
               {product.specs?.care && (
@@ -504,11 +614,84 @@ export function ProductDetailClient({
         </div>
       </div>
 
+      {/* Craft & Capacity */}
+      <section
+        aria-label="Craft and Capacity"
+        className="bg-light-surface-secondary border-t border-light-outline py-section-md lg:py-section-lg"
+      >
+        <div className="max-w-[1360px] mx-auto px-page-margin lg:px-page-margin-lg">
+          <div className="max-w-2xl mb-gutter-xl">
+            <span className="font-label text-label-md uppercase tracking-widest text-champagne-dark block mb-gutter-xs">
+              {craftCapacity.eyebrow}
+            </span>
+            <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface mb-gutter-sm">
+              {craftCapacity.heading}
+            </h2>
+            <p className="font-body text-body-md text-light-on-surface-muted">
+              {craftCapacity.description}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-light-outline border border-light-outline mb-gutter-xl">
+            {craftCapacity.metrics.map((metric) => (
+              <div
+                key={metric.label}
+                className="bg-light-surface p-gutter-md flex flex-col gap-1"
+              >
+                <span className="font-label text-[11px] leading-4 uppercase tracking-wider text-light-on-surface-muted">
+                  {metric.label}
+                </span>
+                <span className="font-body text-body-sm md:text-body-md font-medium text-light-on-surface">
+                  {metric.value}
+                </span>
+              </div>
+            ))}
+          </div>
+
+          <div
+            className={`grid grid-cols-1 sm:grid-cols-2 ${
+              craftCapacity.details.length >= 4
+                ? "lg:grid-cols-4"
+                : craftCapacity.details.length === 3
+                ? "lg:grid-cols-3"
+                : "lg:grid-cols-2"
+            } gap-gutter-lg`}
+          >
+            {craftCapacity.details.map((detail) => (
+              <div
+                key={detail.title}
+                className="bg-light-surface border border-light-outline p-gutter-md flex flex-col gap-gutter-sm"
+              >
+                <div className="relative aspect-square bg-light-surface-secondary overflow-hidden">
+                  <Image
+                    src={detail.image}
+                    alt={detail.alt}
+                    fill
+                    sizes={
+                      craftCapacity.details.length >= 4
+                        ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                        : "(max-width: 640px) 100vw, 33vw"
+                    }
+                    className="object-cover"
+                  />
+                </div>
+                <h3 className="font-headline text-headline-sm text-light-on-surface">
+                  {detail.title}
+                </h3>
+                <p className="font-body text-body-sm text-light-on-surface-muted">
+                  {detail.text}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Related Products */}
       {relatedProducts.length > 0 && (
         <section
           aria-label="Related Products"
-          className="bg-light-surface-secondary border-t border-light-outline py-section-md lg:py-section-lg"
+          className="bg-light-surface border-t border-light-outline py-section-md lg:py-section-lg"
         >
           <div className="max-w-[1360px] mx-auto px-page-margin lg:px-page-margin-lg">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl pb-gutter-md border-b border-light-outline">

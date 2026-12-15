@@ -74,17 +74,17 @@ export function HeroCarousel({
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-dark-surface/80 via-dark-surface/40 to-transparent z-10" />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-dark-surface/70 via-transparent to-transparent z-10" />
 
-        <div className="pointer-events-none absolute inset-0 z-20 flex items-end pb-12 sm:pb-14 lg:pb-20">
+        <div className="pointer-events-none absolute inset-0 z-20 flex items-end pb-11 sm:pb-14 lg:pb-16">
           <div className="max-w-[1360px] w-full mx-auto px-page-margin lg:px-page-margin-lg">
-            <div className="max-w-xl">
-              <span className="font-label text-label-sm uppercase tracking-widest text-champagne-light block mb-gutter-sm">
+            <div className="max-w-lg">
+              <span className="font-label text-label-sm uppercase tracking-widest text-champagne-light block mb-gutter-xs sm:mb-gutter-sm">
                 {eyebrow}
               </span>
-              <HeadingTag className="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface tracking-tight mb-gutter-md">
+              <HeadingTag className="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface tracking-tight mb-gutter-sm sm:mb-gutter-md">
                 {heading}
               </HeadingTag>
               {description && (
-                <p className="font-body text-body-md lg:text-body-lg text-dark-on-surface/90 mb-gutter-lg max-w-md">
+                <p className="font-body text-body-md lg:text-body-lg text-dark-on-surface/90 mb-gutter-md sm:mb-gutter-lg max-w-md">
                   {description}
                 </p>
               )}

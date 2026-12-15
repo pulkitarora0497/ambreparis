@@ -24,12 +24,19 @@ export interface ProductVariant {
   availability: "in_stock" | "out_of_stock";
 }
 
+export interface FragranceNotes {
+  top: string[];
+  mid: string[];
+  base: string[];
+}
+
 export interface ProductSpecs {
   dimensions?: string;
   capacity?: string;
   materials?: string;
   care?: string;
   notes?: string;
+  fragranceNotes?: FragranceNotes;
   compartments?: string;
 }
 

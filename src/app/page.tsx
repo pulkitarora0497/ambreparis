@@ -76,11 +76,10 @@ export default function HomePage() {
       {/* Section 1: Flagship Brand Hero Banner (16:9) */}
       <HeroCarousel
         slides={HERO_SLIDES}
-        eyebrow="Designed in Paris · Everyday Luxury"
+        eyebrow="Designed in Paris"
         heading="The Art of Everyday Luxury."
         description="Fine French perfume oils, 60 LEA pure linen, full-grain leather, and artisan woven totes crafted for daily rituals."
-        primaryCta={{ label: "Explore Collections", href: "#collections" }}
-        secondaryCta={{ label: "Our Story", href: "/our-story" }}
+        primaryCta={{ label: "Our Story", href: "/our-story" }}
       />
 
       {/* Instant Trust Strip */}
@@ -88,66 +87,42 @@ export default function HomePage() {
         aria-label="AMBRÉ Trust Guarantees"
         className="bg-light-surface-secondary border-b border-light-outline"
       >
-        <div className="max-w-[1360px] mx-auto px-page-margin lg:px-page-margin-lg py-gutter-lg">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-xl">
-            <div className="flex items-center md:items-start gap-gutter-sm">
-              <Compass
-                className="w-5 h-5 text-champagne-dark shrink-0 md:mt-0.5"
-                strokeWidth={1.5}
-                aria-hidden="true"
-              />
-              <div>
-                <p className="font-label text-label-md uppercase tracking-wider text-light-on-surface">
-                  Designed in Paris
-                </p>
-                <p className="hidden md:block font-body text-body-sm text-warm-grey">Timeless</p>
+        <div className="max-w-[1360px] mx-auto px-4 sm:px-page-margin lg:px-page-margin-lg py-gutter-md md:py-gutter-lg">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-3 gap-y-4 sm:gap-gutter-md lg:gap-gutter-xl">
+            {[
+              { Icon: Compass, title: "Designed in Paris", subtitle: "Timeless" },
+              {
+                Icon: ShieldCheck,
+                title: "1-Year Free Warranty",
+                subtitle: "Complimentary replacement cover",
+              },
+              {
+                Icon: Tag,
+                title: "Direct Atelier Value",
+                subtitle: "No traditional retail markups",
+              },
+              {
+                Icon: Truck,
+                title: "24-48 Hr Dispatch",
+                subtitle: "Easy WhatsApp checkout & returns",
+              },
+            ].map(({ Icon, title, subtitle }) => (
+              <div key={title} className="flex items-center md:items-start gap-1.5 sm:gap-gutter-sm min-w-0">
+                <Icon
+                  className="w-4 h-4 sm:w-5 sm:h-5 text-champagne-dark shrink-0 md:mt-0.5"
+                  strokeWidth={1.5}
+                  aria-hidden="true"
+                />
+                <div className="min-w-0">
+                  <p className="font-label text-[9.5px] leading-4 tracking-[0.02em] sm:text-label-md sm:tracking-wider uppercase text-light-on-surface whitespace-nowrap">
+                    {title}
+                  </p>
+                  <p className="hidden md:block font-body text-body-sm text-warm-grey">
+                    {subtitle}
+                  </p>
+                </div>
               </div>
-            </div>
-            <div className="flex items-center md:items-start gap-gutter-sm">
-              <ShieldCheck
-                className="w-5 h-5 text-champagne-dark shrink-0 md:mt-0.5"
-                strokeWidth={1.5}
-                aria-hidden="true"
-              />
-              <div>
-                <p className="font-label text-label-md uppercase tracking-wider text-light-on-surface">
-                  1-Year Free Warranty
-                </p>
-                <p className="hidden md:block font-body text-body-sm text-warm-grey">
-                  Complimentary replacement cover
-                </p>
-              </div>
-            </div>
-            <div className="flex items-center md:items-start gap-gutter-sm">
-              <Tag
-                className="w-5 h-5 text-champagne-dark shrink-0 md:mt-0.5"
-                strokeWidth={1.5}
-                aria-hidden="true"
-              />
-              <div>
-                <p className="font-label text-label-md uppercase tracking-wider text-light-on-surface">
-                  Direct Atelier Value
-                </p>
-                <p className="hidden md:block font-body text-body-sm text-warm-grey">
-                  No traditional retail markups
-                </p>
-              </div>
-            </div>
-            <div className="flex items-center md:items-start gap-gutter-sm">
-              <Truck
-                className="w-5 h-5 text-champagne-dark shrink-0 md:mt-0.5"
-                strokeWidth={1.5}
-                aria-hidden="true"
-              />
-              <div>
-                <p className="font-label text-label-md uppercase tracking-wider text-light-on-surface">
-                  24-48 Hr Dispatch
-                </p>
-                <p className="hidden md:block font-body text-body-sm text-warm-grey">
-                  Easy WhatsApp checkout &amp; returns
-                </p>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>

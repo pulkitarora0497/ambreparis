@@ -39,6 +39,11 @@
       "capacity": "100 ml / 3.4 fl oz",
       "materials": "Fine French perfume oils housed in heavy architectural glass",
       "notes": "Top: Saffron & Bergamot. Heart: French Lavender & Rose. Base: Warm Agarwood & White Musk.",
+      "fragranceNotes": {
+        "top": ["Saffron", "Bergamot"],
+        "mid": ["French Lavender", "Rose"],
+        "base": ["Warm Agarwood", "White Musk"]
+      },
       "care": "Store in a cool, dry place away from direct sunlight."
     },
     "seoTitle": "Summer Oud Extrait de Parfum (100 ml) | AMBRÉ",
@@ -84,6 +89,11 @@
       "capacity": "100 ml / 3.4 fl oz",
       "materials": "Fine French perfume oils housed in heavy architectural glass",
       "notes": "Top: Pink Pepper & Pear. Heart: Damask Rose & Peony. Base: Madagascar Vanilla & Cashmere Wood.",
+      "fragranceNotes": {
+        "top": ["Pink Pepper", "Pear"],
+        "mid": ["Damask Rose", "Peony"],
+        "base": ["Madagascar Vanilla", "Cashmere Wood"]
+      },
       "care": "Store in a cool, dry place away from direct sunlight."
     },
     "seoTitle": "Sweetheart Extrait de Parfum (100 ml) | AMBRÉ",
@@ -129,6 +139,11 @@
       "capacity": "100 ml / 3.4 fl oz",
       "materials": "Fine French perfume oils housed in heavy architectural glass",
       "notes": "Top: Calabrian Bergamot & Mint. Heart: Sea Salt & Neroli. Base: White Cedar & Ambroxan.",
+      "fragranceNotes": {
+        "top": ["Calabrian Bergamot", "Mint"],
+        "mid": ["Sea Salt", "Neroli"],
+        "base": ["White Cedar", "Ambroxan"]
+      },
       "care": "Store in a cool, dry place away from direct sunlight."
     },
     "seoTitle": "Ice Extrait de Parfum (100 ml) | AMBRÉ",
@@ -174,6 +189,11 @@
       "capacity": "100 ml / 3.4 fl oz",
       "materials": "Fine French perfume oils housed in heavy architectural glass",
       "notes": "Top: Blood Mandarin & Cardamom. Heart: Warm Cinnamon & Ambergris. Base: Sandalwood & Tonka Bean.",
+      "fragranceNotes": {
+        "top": ["Blood Mandarin", "Cardamom"],
+        "mid": ["Warm Cinnamon", "Ambergris"],
+        "base": ["Sandalwood", "Tonka Bean"]
+      },
       "care": "Store in a cool, dry place away from direct sunlight."
     },
     "seoTitle": "Millionaire Extrait de Parfum (100 ml) | AMBRÉ",
