@@ -28,6 +28,9 @@ export interface FragranceNotes {
   top: string[];
   mid: string[];
   base: string[];
+  topDescription?: string;
+  midDescription?: string;
+  baseDescription?: string;
 }
 
 export interface ProductSpecs {

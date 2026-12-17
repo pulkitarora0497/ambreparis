@@ -13,7 +13,10 @@ import {
   ShieldCheck,
   Truck,
 } from "lucide-react";
+import { MillionaireShowcase } from "@/components/MillionaireShowcase";
 import { ProductCard } from "@/components/ProductCard";
+import { SummerOudShowcase } from "@/components/SummerOudShowcase";
+import { SweetheartShowcase } from "@/components/SweetheartShowcase";
 import { useCart } from "@/context/CartContext";
 import { getCraftCapacityProfile } from "@/data/craftCapacity";
 import { useHorizontalCarousel } from "@/hooks/useHorizontalCarousel";
@@ -26,9 +29,9 @@ import {
 import type { FragranceNotes, Product, ProductSpecs } from "@/types/product";
 
 const PERFUME_NOTE_TIERS = [
-  { key: "top", label: "Top Notes", role: "Opening" },
-  { key: "mid", label: "Mid Notes", role: "Heart" },
-  { key: "base", label: "Base Notes", role: "Dry-Down" },
+  { key: "top", descKey: "topDescription", label: "Top Notes", role: "Opening" },
+  { key: "mid", descKey: "midDescription", label: "Middle Notes", role: "Heart" },
+  { key: "base", descKey: "baseDescription", label: "Base Notes", role: "Dry-Down" },
 ] as const;
 
 function getFragranceNotes(specs?: ProductSpecs): FragranceNotes | null {
@@ -101,7 +104,7 @@ export function ProductDetailClient({
   const defaultVariant = product.variants?.[0];
   const isPerfume = product.category === "perfumes";
   const fragranceNotes = isPerfume ? getFragranceNotes(product.specs) : null;
-  const craftCapacity = getCraftCapacityProfile(product);
+  const craftCapacity = !isPerfume ? getCraftCapacityProfile(product) : null;
 
   const handleAddToCart = () => {
     addToCart(product, {
@@ -213,33 +216,57 @@ export function ProductDetailClient({
                 {...galleryTrackProps}
                 className={`flex w-full h-full overflow-x-auto no-scrollbar focus:outline-none ${gallerySnapClass}`}
               >
-                {product.images.map((img, idx) => (
-                  <div
-                    key={`${img}-${idx}`}
-                    className="relative w-full h-full shrink-0 snap-center snap-always bg-light-surface-secondary"
-                  >
-                    <Image
-                      src={img}
-                      alt={
-                        idx === 0
-                          ? product.altText
-                          : `${product.name} view ${idx + 1}`
-                      }
-                      fill
-                      priority={idx === 0}
-                      draggable={false}
-                      sizes="(max-width: 1024px) 100vw, 58vw"
-                      className="object-cover select-none"
-                    />
-                  </div>
-                ))}
+                {product.images.map((img, idx) => {
+                  const isPortrait = img.includes("golden-hour");
+                  const isModel = img.includes("-model");
+                  const isWhyYours = img.includes("why-yours");
+                  const imageFitClass = isPortrait
+                    ? "object-contain bg-dark-surface"
+                    : isModel
+                    ? "object-cover object-top"
+                    : isWhyYours
+                    ? "object-cover object-[50%_65%]"
+                    : "object-cover";
+
+                  return (
+                    <div
+                      key={`${img}-${idx}`}
+                      className={`relative w-full h-full shrink-0 snap-center snap-always ${
+                        isPortrait ? "bg-dark-surface" : "bg-light-surface-secondary"
+                      }`}
+                    >
+                      <Image
+                        src={img}
+                        alt={
+                          idx === 0
+                            ? product.altText
+                            : `${product.name} view ${idx + 1}`
+                        }
+                        fill
+                        priority={idx === 0}
+                        draggable={false}
+                        sizes="(max-width: 1024px) 100vw, 58vw"
+                        className={`${imageFitClass} select-none`}
+                      />
+                    </div>
+                  );
+                })}
               </div>
             </div>
 
             {product.images.length > 1 && (
-              <div className="grid grid-cols-5 gap-gutter-sm">
+              <div
+                className={`grid ${
+                  product.images.length === 8 || product.images.length === 4
+                    ? "grid-cols-4"
+                    : product.images.length === 6
+                    ? "grid-cols-3 sm:grid-cols-6"
+                    : "grid-cols-5"
+                } gap-gutter-sm`}
+              >
                 {product.images.map((img, idx) => {
                   const active = activeImageIndex === idx;
+                  const isModel = img.includes("-model");
                   return (
                     <button
                       key={`${img}-${idx}`}
@@ -258,7 +285,7 @@ export function ProductDetailClient({
                         alt={`${product.name} view ${idx + 1}`}
                         fill
                         sizes="120px"
-                        className="object-cover"
+                        className={`object-cover ${isModel ? "object-top" : ""}`}
                       />
                     </button>
                   );
@@ -497,11 +524,12 @@ export function ProductDetailClient({
                     <div className="border border-light-outline bg-light-surface-secondary divide-y divide-light-outline">
                       {PERFUME_NOTE_TIERS.map((tier) => {
                         const tierNotes = fragranceNotes[tier.key];
+                        const tierDescription = fragranceNotes[tier.descKey];
                         if (!tierNotes.length) return null;
                         return (
                           <div
                             key={tier.key}
-                            className="grid grid-cols-[112px_1fr] sm:grid-cols-[124px_1fr] items-stretch"
+                            className="grid grid-cols-[124px_1fr] sm:grid-cols-[136px_1fr] items-stretch"
                           >
                             <div className="px-3 sm:px-gutter-md py-3 border-r border-light-outline flex flex-col justify-center">
                               <span className="font-label text-label-sm uppercase tracking-wider text-light-on-surface whitespace-nowrap">
@@ -511,15 +539,22 @@ export function ProductDetailClient({
                                 {tier.role}
                               </span>
                             </div>
-                            <div className="px-3 sm:px-gutter-md py-3 flex flex-wrap items-center gap-1.5">
-                              {tierNotes.map((note) => (
-                                <span
-                                  key={note}
-                                  className="inline-flex items-center border border-light-outline bg-light-surface px-2.5 py-1 font-body text-body-sm text-light-on-surface"
-                                >
-                                  {note}
-                                </span>
-                              ))}
+                            <div className="px-3 sm:px-gutter-md py-3 flex flex-col justify-center gap-2">
+                              <div className="flex flex-wrap items-center gap-1.5">
+                                {tierNotes.map((note) => (
+                                  <span
+                                    key={note}
+                                    className="inline-flex items-center border border-light-outline bg-light-surface px-2.5 py-1 font-body text-body-sm text-light-on-surface"
+                                  >
+                                    {note}
+                                  </span>
+                                ))}
+                              </div>
+                              {tierDescription && (
+                                <p className="font-body text-[12px] leading-4 text-light-on-surface-muted">
+                                  {tierDescription}
+                                </p>
+                              )}
                             </div>
                           </div>
                         );
@@ -614,84 +649,114 @@ export function ProductDetailClient({
         </div>
       </div>
 
-      {/* Craft & Capacity */}
-      <section
-        aria-label="Craft and Capacity"
-        className="bg-light-surface-secondary border-t border-light-outline py-section-md lg:py-section-lg"
-      >
-        <div className="max-w-[1360px] mx-auto px-page-margin lg:px-page-margin-lg">
-          <div className="max-w-2xl mb-gutter-xl">
-            <span className="font-label text-label-md uppercase tracking-widest text-champagne-dark block mb-gutter-xs">
-              {craftCapacity.eyebrow}
-            </span>
-            <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface mb-gutter-sm">
-              {craftCapacity.heading}
-            </h2>
-            <p className="font-body text-body-md text-light-on-surface-muted">
-              {craftCapacity.description}
-            </p>
-          </div>
+      {product.id === "millionaire" && (
+        <MillionaireShowcase
+          product={product}
+          onAddToCart={handleAddToCart}
+          onBuyNow={handleBuyNow}
+        />
+      )}
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-light-outline border border-light-outline mb-gutter-xl">
-            {craftCapacity.metrics.map((metric) => (
-              <div
-                key={metric.label}
-                className="bg-light-surface p-gutter-md flex flex-col gap-1"
-              >
-                <span className="font-label text-[11px] leading-4 uppercase tracking-wider text-light-on-surface-muted">
-                  {metric.label}
-                </span>
-                <span className="font-body text-body-sm md:text-body-md font-medium text-light-on-surface">
-                  {metric.value}
-                </span>
-              </div>
-            ))}
-          </div>
+      {product.id === "sweetheart" && (
+        <SweetheartShowcase
+          product={product}
+          onAddToCart={handleAddToCart}
+          onBuyNow={handleBuyNow}
+        />
+      )}
 
-          <div
-            className={`grid grid-cols-1 sm:grid-cols-2 ${
-              craftCapacity.details.length >= 4
-                ? "lg:grid-cols-4"
-                : craftCapacity.details.length === 3
-                ? "lg:grid-cols-3"
-                : "lg:grid-cols-2"
-            } gap-gutter-lg`}
-          >
-            {craftCapacity.details.map((detail) => (
-              <div
-                key={detail.title}
-                className="bg-light-surface border border-light-outline p-gutter-md flex flex-col gap-gutter-sm"
-              >
-                <div className="relative aspect-square bg-light-surface-secondary overflow-hidden">
-                  <Image
-                    src={detail.image}
-                    alt={detail.alt}
-                    fill
-                    sizes={
-                      craftCapacity.details.length >= 4
-                        ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                        : "(max-width: 640px) 100vw, 33vw"
-                    }
-                    className="object-cover"
-                  />
+      {product.id === "summer-oud" && (
+        <SummerOudShowcase
+          product={product}
+          onAddToCart={handleAddToCart}
+          onBuyNow={handleBuyNow}
+        />
+      )}
+
+      {/* Craft & Capacity (non-perfume products) */}
+      {!isPerfume && craftCapacity && (
+        <section
+          aria-label="Craft and Capacity"
+          className="bg-light-surface-secondary border-t border-light-outline py-section-md lg:py-section-lg"
+        >
+          <div className="max-w-[1360px] mx-auto px-page-margin lg:px-page-margin-lg">
+            <div className="max-w-2xl mb-gutter-xl">
+              <span className="font-label text-label-md uppercase tracking-widest text-champagne-dark block mb-gutter-xs">
+                {craftCapacity.eyebrow}
+              </span>
+              <h2 className="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface mb-gutter-sm">
+                {craftCapacity.heading}
+              </h2>
+              <p className="font-body text-body-md text-light-on-surface-muted">
+                {craftCapacity.description}
+              </p>
+            </div>
+
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-light-outline border border-light-outline mb-gutter-xl">
+              {craftCapacity.metrics.map((metric) => (
+                <div
+                  key={metric.label}
+                  className="bg-light-surface p-gutter-md flex flex-col gap-1"
+                >
+                  <span className="font-label text-[11px] leading-4 uppercase tracking-wider text-light-on-surface-muted">
+                    {metric.label}
+                  </span>
+                  <span className="font-body text-body-sm md:text-body-md font-medium text-light-on-surface">
+                    {metric.value}
+                  </span>
                 </div>
-                <h3 className="font-headline text-headline-sm text-light-on-surface">
-                  {detail.title}
-                </h3>
-                <p className="font-body text-body-sm text-light-on-surface-muted">
-                  {detail.text}
-                </p>
-              </div>
-            ))}
+              ))}
+            </div>
+
+            <div
+              className={`grid grid-cols-1 sm:grid-cols-2 ${
+                craftCapacity.details.length >= 4
+                  ? "lg:grid-cols-4"
+                  : craftCapacity.details.length === 3
+                  ? "lg:grid-cols-3"
+                  : "lg:grid-cols-2"
+              } gap-gutter-lg`}
+            >
+              {craftCapacity.details.map((detail) => (
+                <div
+                  key={detail.title}
+                  className="bg-light-surface border border-light-outline p-gutter-md flex flex-col gap-gutter-sm"
+                >
+                  <div className="relative aspect-square bg-light-surface-secondary overflow-hidden">
+                    <Image
+                      src={detail.image}
+                      alt={detail.alt}
+                      fill
+                      sizes={
+                        craftCapacity.details.length >= 4
+                          ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                          : "(max-width: 640px) 100vw, 33vw"
+                      }
+                      className="object-cover"
+                    />
+                  </div>
+                  <h3 className="font-headline text-headline-sm text-light-on-surface">
+                    {detail.title}
+                  </h3>
+                  <p className="font-body text-body-sm text-light-on-surface-muted">
+                    {detail.text}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Related Products */}
       {relatedProducts.length > 0 && (
         <section
           aria-label="Related Products"
-          className="bg-light-surface border-t border-light-outline py-section-md lg:py-section-lg"
+          className={`${
+            isPerfume && product.id !== "millionaire" && product.id !== "sweetheart"
+              ? "bg-light-surface-secondary"
+              : "bg-light-surface"
+          } border-t border-light-outline py-section-md lg:py-section-lg`}
         >
           <div className="max-w-[1360px] mx-auto px-page-margin lg:px-page-margin-lg">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl pb-gutter-md border-b border-light-outline">
@@ -728,8 +793,8 @@ export function ProductDetailClient({
       )}
 
       {/* Sticky Mobile Purchase Bar */}
-      <div className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-light-surface border-t border-light-outline px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-md shadow-drawer">
-        <div>
+      <div className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-light-surface border-t border-light-outline px-page-margin py-3 flex items-center justify-between gap-gutter-md shadow-drawer">
+        <div className="shrink-0">
           <p className="font-title text-title-md text-light-on-surface tabular-nums">
             {formatINR(product.price)}
           </p>
@@ -741,7 +806,7 @@ export function ProductDetailClient({
           type="button"
           disabled={!isInStock}
           onClick={handleAddToCart}
-          className="flex-1 text-center bg-light-primary text-light-on-primary py-gutter-sm px-gutter-lg font-label text-label-md uppercase tracking-widest"
+          className="flex-1 min-h-[48px] flex items-center justify-center text-center bg-light-primary text-light-on-primary py-gutter-md px-gutter-lg font-label text-label-lg uppercase tracking-widest hover:bg-champagne-dark transition-colors duration-state-change disabled:opacity-50"
         >
           {isInStock ? "ADD TO CART" : "OUT OF STOCK"}
         </button>

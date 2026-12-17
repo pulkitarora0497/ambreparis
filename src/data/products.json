@@ -3,21 +3,23 @@
     "id": "summer-oud",
     "slug": "summer-oud-extrait-de-parfum",
     "name": "Summer Oud",
-    "shortDescription": "Oud · Saffron · Lavender · 100 ml",
-    "description": "Crafted with fine French perfume oils, Summer Oud balances luminous saffron and bergamot over French lavender and warm agarwood for a lingering signature from day to night.",
+    "shortDescription": "30% French Perfume Oils · Bergamot · Soft Oud · White Musk · 100 ml",
+    "description": "Crafted with a 30% French perfume oil concentration and tailored for Indian weather, Summer Oud opens fresh and citrusy with bergamot, lemon, and saffron, moves into an elegant heart of white rose, jasmine, soft oud, and patchouli, and dries down creamy and warm with white musk, sandalwood, amber, and vanilla.",
     "price": 1990,
     "mrp": 2990,
     "images": [
       "/products/perfume-summer-oud.png",
-      "/products/perfume-summer-oud-lifestyle.jpg",
-      "/products/perfume-glass-detail.jpg",
-      "/products/perfume-formulation-notes.jpg",
-      "/products/perfume-summer-oud-nobg.png"
+      "/products/perfume-summer-oud-indian-weather.jpg",
+      "/products/perfume-summer-oud-why-yours.jpg",
+      "/products/perfume-summer-oud-model-portrait.jpg",
+      "/products/perfume-summer-oud-model-collarbone.jpg",
+      "/products/perfume-summer-oud-lifestyle.jpg"
     ],
     "category": "perfumes",
     "categoryLabel": "Perfumes",
     "tags": [
       "Extrait de Parfum",
+      "30% Perfume Oil",
       "100 ml",
       "French Perfume Oils",
       "Unisex"
@@ -29,7 +31,7 @@
       {
         "id": "summer-oud-100ml",
         "label": "100 ml",
-        "subLabel": "Extrait de Parfum",
+        "subLabel": "30% Extrait de Parfum",
         "price": 1990,
         "mrp": 2990,
         "availability": "in_stock"
@@ -37,32 +39,39 @@
     ],
     "specs": {
       "capacity": "100 ml / 3.4 fl oz",
-      "materials": "Fine French perfume oils housed in heavy architectural glass",
-      "notes": "Top: Saffron & Bergamot. Heart: French Lavender & Rose. Base: Warm Agarwood & White Musk.",
+      "materials": "30% French perfume oil concentration housed in heavy architectural glass",
+      "notes": "Top: Bergamot, Lemon & Saffron. Middle: White Rose, Jasmine, Soft Oud & Patchouli. Base: White Musk, Sandalwood, Amber & Vanilla.",
       "fragranceNotes": {
-        "top": ["Saffron", "Bergamot"],
-        "mid": ["French Lavender", "Rose"],
-        "base": ["Warm Agarwood", "White Musk"]
+        "top": ["Bergamot", "Lemon", "Saffron"],
+        "topDescription": "Fresh, citrusy, slightly spicy opening.",
+        "mid": ["White Rose", "Jasmine", "Soft Oud", "Patchouli"],
+        "midDescription": "Elegant floral character with smooth, woody depth.",
+        "base": ["White Musk", "Sandalwood", "Amber", "Vanilla"],
+        "baseDescription": "Creamy, warm, clean and softly sweet dry-down."
       },
       "care": "Store in a cool, dry place away from direct sunlight."
     },
     "seoTitle": "Summer Oud Extrait de Parfum (100 ml) | AMBRÉ",
-    "seoDescription": "Shop AMBRÉ Summer Oud Extrait de Parfum crafted with fine French perfume oils. Oud · Saffron · Lavender · 100 ml. Includes 1-year complimentary warranty.",
+    "seoDescription": "Shop AMBRÉ Summer Oud Extrait de Parfum crafted with 30% fine French perfume oils for Indian weather. Bergamot · Saffron · White Rose · Soft Oud · White Musk & Sandalwood · 100 ml. COD available with 7-day easy returns & 1-year warranty.",
     "altText": "AMBRÉ Summer Oud Extrait de Parfum 100ml glass flacon"
   },
   {
     "id": "sweetheart",
     "slug": "sweetheart-extrait-de-parfum",
     "name": "Sweetheart",
-    "shortDescription": "Damask Rose · Peony · Vanilla · 100 ml",
-    "description": "Soft floral radiance composed with fine French perfume oils. Damask rose and airy peony settle gently into warm Madagascar vanilla for effortless daytime elegance.",
+    "shortDescription": "Bitter Almond · Jasmine Sambac · Tonka Bean · 100 ml",
+    "description": "Crafted with fine French perfume oils, Sweetheart opens with a sweet, nutty burst of bitter almond and rich coffee, unfolds into a creamy white floral heart of jasmine sambac and tuberose, and settles into a warm, sensual dry-down of tonka bean and cocoa.",
     "price": 1990,
     "mrp": 2990,
     "images": [
       "/products/perfume-sweetheart.jpg",
-      "/products/perfume-sweetheart-nobg.png",
-      "/products/perfume-glass-detail.jpg",
-      "/products/perfume-formulation-notes.jpg"
+      "/products/perfume-sweetheart-pour-femme.jpg",
+      "/products/perfume-sweetheart-guarantees.jpg",
+      "/products/perfume-sweetheart-for-you.jpg",
+      "/products/perfume-sweetheart-model-portrait.jpg",
+      "/products/perfume-sweetheart-bag-fit.jpg",
+      "/products/perfume-sweetheart-flatlay.jpg",
+      "/products/perfume-sweetheart-outdoor-model.jpg"
     ],
     "category": "perfumes",
     "categoryLabel": "Perfumes",
@@ -88,16 +97,19 @@
     "specs": {
       "capacity": "100 ml / 3.4 fl oz",
       "materials": "Fine French perfume oils housed in heavy architectural glass",
-      "notes": "Top: Pink Pepper & Pear. Heart: Damask Rose & Peony. Base: Madagascar Vanilla & Cashmere Wood.",
+      "notes": "Top: Bitter Almond & Coffee. Middle: Jasmine Sambac & Tuberose. Base: Tonka Bean & Cocoa.",
       "fragranceNotes": {
-        "top": ["Pink Pepper", "Pear"],
-        "mid": ["Damask Rose", "Peony"],
-        "base": ["Madagascar Vanilla", "Cashmere Wood"]
+        "top": ["Bitter Almond", "Coffee"],
+        "topDescription": "Sweet, nutty, slightly bitter and rich opening.",
+        "mid": ["Jasmine Sambac", "Tuberose"],
+        "midDescription": "Creamy white florals with an elegant, sensual character.",
+        "base": ["Tonka Bean", "Cocoa"],
+        "baseDescription": "Warm, sweet, creamy and slightly chocolatey dry-down."
       },
       "care": "Store in a cool, dry place away from direct sunlight."
     },
     "seoTitle": "Sweetheart Extrait de Parfum (100 ml) | AMBRÉ",
-    "seoDescription": "Shop AMBRÉ Sweetheart Extrait de Parfum crafted with fine French perfume oils. Damask Rose · Peony · Vanilla · 100 ml. Includes 1-year complimentary warranty.",
+    "seoDescription": "Shop AMBRÉ Sweetheart Extrait de Parfum crafted with fine French perfume oils. Bitter Almond · Coffee · Jasmine Sambac · Tuberose · Tonka Bean & Cocoa · 100 ml. COD available with 7-day easy returns & 1-year warranty.",
     "altText": "AMBRÉ Sweetheart Extrait de Parfum 100ml blush glass bottle"
   },
   {
@@ -154,20 +166,25 @@
     "id": "millionaire",
     "slug": "millionaire-extrait-de-parfum",
     "name": "Millionaire",
-    "shortDescription": "Ambergris · Warm Spice · Sandalwood · 100 ml",
-    "description": "Golden ambergris and warm cardamom unfold into toasted tonka bean and smooth Mysore sandalwood, crafted for evening presence and celebratory occasions.",
+    "shortDescription": "30% French Perfume Oils · Blood Mandarin · Warm Amber · 100 ml",
+    "description": "Formulated with a 30% French perfume oil concentration, Millionaire opens with a fresh, juicy, slightly minty burst of blood mandarin, peppermint, and grapefruit before unfolding into a warm spicy floral heart of rose absolute and cinnamon, settling into a rich, sensual dry-down of leather accord, amber, Indian patchouli, and woody notes.",
     "price": 1990,
     "mrp": 2990,
     "images": [
       "/products/perfume-millionaire.png",
-      "/products/perfume-millionaire-studio.jpg",
-      "/products/perfume-millionaire-nobg.png",
-      "/products/perfume-glass-detail.jpg"
+      "/products/perfume-millionaire-long-lasting.jpg",
+      "/products/perfume-millionaire-benefits.jpg",
+      "/products/perfume-millionaire-why-yours.jpg",
+      "/products/perfume-millionaire-notes-guide.jpg",
+      "/products/perfume-millionaire-in-hand.jpg",
+      "/products/perfume-millionaire-model.jpg",
+      "/products/perfume-millionaire-golden-hour.jpg"
     ],
     "category": "perfumes",
     "categoryLabel": "Perfumes",
     "tags": [
       "Extrait de Parfum",
+      "30% Perfume Oil",
       "100 ml",
       "French Perfume Oils",
       "Unisex"
@@ -179,7 +196,7 @@
       {
         "id": "millionaire-100ml",
         "label": "100 ml",
-        "subLabel": "Extrait de Parfum",
+        "subLabel": "30% Extrait de Parfum",
         "price": 1990,
         "mrp": 2990,
         "availability": "in_stock"
@@ -187,17 +204,20 @@
     ],
     "specs": {
       "capacity": "100 ml / 3.4 fl oz",
-      "materials": "Fine French perfume oils housed in heavy architectural glass",
-      "notes": "Top: Blood Mandarin & Cardamom. Heart: Warm Cinnamon & Ambergris. Base: Sandalwood & Tonka Bean.",
+      "materials": "30% French perfume oil concentration housed in heavy architectural glass",
+      "notes": "Top: Blood Mandarin, Peppermint & Grapefruit. Middle: Rose Absolute, Cinnamon & Spicy Notes. Base: Leather Accord, Amber, Indian Patchouli & Woody Notes.",
       "fragranceNotes": {
-        "top": ["Blood Mandarin", "Cardamom"],
-        "mid": ["Warm Cinnamon", "Ambergris"],
-        "base": ["Sandalwood", "Tonka Bean"]
+        "top": ["Blood Mandarin", "Peppermint", "Grapefruit"],
+        "topDescription": "Fresh, juicy, sweet and slightly minty opening.",
+        "mid": ["Rose Absolute", "Cinnamon", "Spicy Notes"],
+        "midDescription": "Warm, spicy, floral and slightly sweet heart.",
+        "base": ["Leather Accord", "Amber", "Indian Patchouli", "Woody Notes"],
+        "baseDescription": "Rich, warm, leathery, woody and sensual dry-down."
       },
       "care": "Store in a cool, dry place away from direct sunlight."
     },
     "seoTitle": "Millionaire Extrait de Parfum (100 ml) | AMBRÉ",
-    "seoDescription": "Shop AMBRÉ Millionaire Extrait de Parfum crafted with fine French perfume oils. Ambergris · Warm Spice · Sandalwood · 100 ml. Includes 1-year complimentary warranty.",
+    "seoDescription": "Shop AMBRÉ Millionaire Extrait de Parfum crafted with 30% fine French perfume oils. Blood Mandarin · Peppermint · Rose Absolute · Cinnamon · Leather Accord & Amber · 100 ml. COD available with 7-day easy returns & 1-year warranty.",
     "altText": "AMBRÉ Millionaire Extrait de Parfum 100ml golden bottle"
   },
   {
